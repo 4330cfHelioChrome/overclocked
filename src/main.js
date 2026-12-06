@@ -1,4 +1,5 @@
 import './style.css';
+import { initI18n } from './i18n.js';
 import { clear } from './util/dom.js';
 import { mountTitle } from './ui/title.js';
 import { mountDesign } from './ui/design.js';
@@ -36,4 +37,5 @@ const app = {
   },
 };
 
+initI18n();
 app.go('title');

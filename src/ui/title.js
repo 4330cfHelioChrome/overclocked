@@ -2,7 +2,8 @@ import { h } from '../util/dom.js';
 import { DIFFICULTIES } from '../game/config.js';
 import { Match } from '../game/match.js';
 import { Case } from '../game/case.js';
-import { isMuted, setMuted, sfx } from '../audio.js';
+import { sfx } from '../audio.js';
+import { showSettings } from './settings.js';
 import { showRecords } from './records.js';
 import { loadProfile } from '../storage.js';
 import { streakMultiplier } from '../game/upgrades.js';
@@ -41,16 +42,6 @@ export function mountTitle(root, app) {
     );
   }
   renderDiff();
-
-  const soundBtn = h('button', {
-    class: 'btn small',
-    onclick: () => {
-      setMuted(!isMuted());
-      soundBtn.textContent = isMuted() ? 'SOUND: OFF' : 'SOUND: ON';
-      sfx.click();
-    },
-  });
-  soundBtn.textContent = isMuted() ? 'SOUND: OFF' : 'SOUND: ON';
 
   const howTo = h(
     'section',
@@ -123,7 +114,7 @@ export function mountTitle(root, app) {
         },
         'HOW TO PLAY',
       ),
-      soundBtn,
+      h('button', { class: 'btn', onclick: () => showSettings(root, app) }, 'SETTINGS'),
     ),
   );
 
