@@ -8,7 +8,7 @@
   --amber: #ffb43a;
   --red: #ff4d4d;
   --cyan: #5fe6ff;
-  font-family: ui-monospace, 'Cascadia Mono', 'Courier New', monospace;
+  font-family: ui-monospace, 'Cascadia Mono', 'Courier New', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', monospace;
 }
 
 * { box-sizing: border-box; }
