@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Overclocked</title>
+  <rect width="64" height="64" rx="12" fill="#04080a"/>
+  <!-- overclock gauge: open ring with a hot red tail -->
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#1c3a2a" stroke-width="5"/>
+  <path d="M32 10 A22 22 0 1 1 10.7 37.6" fill="none" stroke="#7dffa3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M10.7 37.6 A22 22 0 0 1 14 20" fill="none" stroke="#ff4d4d" stroke-width="5" stroke-linecap="round"/>
+  <!-- robot eye / core -->
+  <circle cx="32" cy="32" r="9" fill="#12301f" stroke="#7dffa3" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="4" fill="#ffb43a"/>
+  <rect x="30.5" y="3" width="3" height="7" rx="1.5" fill="#7dffa3"/>
+</svg>
