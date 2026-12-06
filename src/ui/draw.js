@@ -1,3 +1,4 @@
+import { tr } from '../i18n.js';
 // Canvas drawing helpers for the lab scene. Pure functions: they only paint what they are given.
 // Coordinates are "logical" (960 x 360); the scene scales the whole canvas.
 export const W = 960;
@@ -365,7 +366,7 @@ export function drawRobot(ctx, o) {
 export function drawBubble(ctx, x, y, text, alpha) {
   ctx.font = '12px ui-monospace, monospace';
   const maxW = 150;
-  const words = text.split(' ');
+  const words = tr(text).split(' ');
   const lines = [];
   let line = '';
   for (const word of words) {
