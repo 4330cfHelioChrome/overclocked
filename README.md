@@ -27,6 +27,8 @@ npm run check   # balance check: tests builds against every rule in Node
 | `src/ui/scene.js`, `src/ui/draw.js` | Live lab scene on a canvas: `scene.js` holds animation state and events, `draw.js` only paints. |
 | `src/ui/coach.js` | Tip popups (remembered in localStorage). |
 | `src/game/evidence.js` | Rules out theories that contradict past shifts. |
+| `src/i18n.js`, `src/i18n/` | Translation layer. `keys.js` = English source strings, `patterns.js` = dynamic strings, `<code>.js` = generated language packs (do not edit). |
+| `i18n-src/<code>.txt` | Editable translations (`N|text` lines). After editing run `node scripts/i18n-build.mjs` (validates and regenerates `src/i18n/<code>.js`). |
 | `src/audio.js` | Sound effects made with Web Audio (no audio files). |
 | `src/storage.js` | Records saved in the browser's localStorage. |
 | `scripts/check-balance.mjs` | Balance test used by `npm run check`. |
@@ -60,3 +62,7 @@ Unit unrest builds over time, hints fire at 30% / 60% / 85%, rebellion at 100%.
 
 1. Add an object to `RULES` in `src/game/rules.js` (id, tier, name, brief, glitch, danger, prematch, dialogue, logs).
 2. Run `npm run check`: it fails if no tested build survives or none triggers a rebellion.
+
+## Translating
+
+Languages: en, ko, ja, zh, es, pt, de, fr. English text stays in the code; every string that reaches the screen is looked up by its English text (exact match in `keys.js`, otherwise a pattern in `patterns.js`). To add or change a line edit `i18n-src/<code>.txt`, then run `node scripts/i18n-build.mjs`. Adding a new English string means appending it to `i18n-src/keys.txt`, running `node scripts/i18n-keys.mjs`, and adding a line to every language file.
