@@ -21,9 +21,9 @@ export function showSettings(root, app) {
               'button',
               {
                 class: `btn${getLang() === l.id ? ' primary' : ''}`,
-                onclick: () => {
+                onclick: async () => {
                   if (getLang() === l.id) return;
-                  setLang(l.id);
+                  await setLang(l.id);
                   sfx.click();
                   // rebuild the title screen in the new language, then reopen this window
                   app.go('title');
