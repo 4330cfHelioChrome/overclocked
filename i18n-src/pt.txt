@@ -1,0 +1,435 @@
+[d]
+0|Fácil
+1|Normal
+2|Difícil
+3|Calmo
+4|Inquieto
+5|Agitado
+6|Crítico
+7|Rebelião
+8|Estável
+9|Baixo
+10|Médio
+11|Alto
+12|1 regra oculta entre 4 / textos das regras visíveis / 5 testes
+13|2 regras ocultas + números secretos / sem textos das regras / 6 testes
+14|2 de 10 regras + números secretos / declarações falsas / 7 testes
+15|> SEQUÊNCIA DE INICIALIZAÇÃO ........ OK
+16|> TERMINAL DA DIVISÃO DE ROBÓTICA v1.0
+17|> AUTENTICAÇÃO: CIENTISTA ...... CONCEDIDA
+18|> AVISO: AS UNIDADES PODEM SE TORNAR AUTOCONSCIENTES
+19|Um esquadrão de robôs se rebelou e ninguém sabe por quê. Teste configurações diferentes, observe quem se revolta e deduza a(s) regra(s) oculta(s) por trás da rebelião.
+20|Menos testes = mais pontos.
+21|Como jogar
+22|TESTE: dê configurações diferentes (INT / PWR / CTL) a 4 robôs e execute um turno de teste curto. Uma regra oculta faz algumas configurações se rebelarem.
+23|LEIA: o registro mostra como cada unidade reagiu. Compare as configurações: quem ficou calmo e quem se rebelou?
+24|REDUZA: teorias que contradizem seus testes são riscadas no Quadro de Teorias.
+25|ACUSE: nomeie a(s) regra(s) oculta(s). Menos testes usados = mais pontos. Uma acusação errada custa pontos e tentativas.
+26|O MODO ARCADE é a versão antiga em tempo real: produza recursos, sobrecarregue e acalme as ondas.
+27|Escolha a dificuldade
+28|Iniciar investigação
+29|Modo arcade
+30|Loja de melhorias
+31|Recordes
+32|Configurações
+33|Som: ligado
+34|Som: desligado
+35|Idioma
+36|Som
+37|Lig.
+38|Desl.
+39|Resfriar
+40|Fechar
+41|Melhor pontuação
+42|Partidas
+43|Sobrevivências
+44|Regras resolvidas
+45|Data
+46|Modo
+47|Pontos
+48|Resultado
+49|Regra
+50|Rebelião
+51|Resolvido
+52|Nenhuma partida jogada ainda.
+53|Apagar tudo
+54|Clique de novo: apaga recordes, sequência e melhorias
+55|Vaga extra de teste
+56|+1 turno de teste por caso
+57|Computador do laboratório
+58|A prévia da configuração mostra com mais detalhes como um teste separa as teorias
+59|Psicologia robótica
+60|As declarações dos robôs têm 30% menos chance de serem falsas
+61|Segunda opinião
+62|Uma acusação errada custa 80 pontos a menos
+63|Loja de melhorias
+64|Os créditos vêm de partidas concluídas. As melhorias são permanentes e valem a partir da próxima partida.
+65|Máx.
+66|Nível máximo
+67|Créditos insuficientes
+68|Créditos
+69|Voltar
+70|< Voltar
+71|Arquivo do caso
+72|Briefing
+73|Configuração de teste
+74|Registro de testes
+75|Quadro de teorias
+76|? Ajuda
+77|Ver dicas novamente
+78|Dica
+79|Configurações aleatórias
+80|Redefinir 4/4/4
+81|Pular >>
+82|... Teste em andamento
+83|Sem testes restantes - acuse abaixo
+84|Arquivo do caso: vazio. Você está por conta própria.
+85|Ainda não há testes. Escolha uma configuração e pressione Executar turno de teste. Cada teste fica registrado aqui.
+86|Computador do laboratório: esta configuração não ensinaria nada de novo. Mude-a.
+87|Computador do laboratório: esta configuração consegue distinguir algumas teorias.
+88|Só uma resposta combina com as evidências. Selecione-a e ACUSE!
+89|!! Confirmar acusação !!
+90|* aparece em todas as combinações restantes
+91|Acusado e refutado pelo laboratório.
+92|Descartada.
+93|Potência acima de
+94|Controle acima de
+95|Diferença máx. de atributos
+96|Potência média acima de
+97|Potência acima de:
+98|Controle acima de:
+99|Diferença máx. de atributos:
+100|Potência média acima de:
+101|inteligência
+102|potência
+103|controle
+104|ciclos de trabalho mais rápidos
+105|mais produção por ciclo
+106|mais seguro, porém mais lento
+107|Vista ao vivo do laboratório de testes
+108|Vista ao vivo do laboratório de robôs
+109|Objetivo
+110|Nota do laboratório
+111|INT = ciclos mais rápidos   PWR = mais por ciclo   CTL = mais seguro, porém mais lento   Dica: dê configurações DIFERENTES às unidades para compará-las.
+112|Escaneie uma unidade para verificar a ameaça (opcional)
+113|Escolha uma regra suspeita no caderno (opcional)
+114|Pressione Iniciar produção
+115|Iniciar produção
+116|Veja a coluna de agitação no relatório do turno, escaneie novas configurações e ajuste.
+117|não escaneada
+118|Pontos de atributos
+119|+ Adicionar unidade
+120|- Remover unidade
+121|Durante a produção: SOBRECARREGUE uma unidade (teclas 1-5) para produzir mais, mas com mais inquietação; RESFRIE uma unidade (Q W E R T) em emergências.
+122|Caderno de dedução
+123|Qual regra está ativa nesta partida? Escolha sua suspeita; você pode mudar a qualquer momento.
+124|Após cada turno, as teorias que contradizem o que você viu são riscadas aqui.
+125|Ainda sem suspeita
+126|Relatório do turno
+127|Sem rebelião
+128|Unidade
+129|INT / PWR / CTL
+130|Produção
+131|Tempo de sobrecarga
+132|Agitação máxima
+133|  (base x1 / x1.5 / x2 = 1-3 estrelas)
+134|Próximo turno: ajuste as configurações
+135|Ninguém ficou estressado: há margem para arriscar. Aumente INT ou PWR em uma unidade, ou sobrecarregue mais.
+136|Todas as unidades ficaram estressadas. Mude bastante as configurações e compare o que cada unidade faz de diferente.
+137|Algumas unidades ficaram calmas e outras não: a diferença entre seus atributos é sua principal pista.
+138|Laboratório a salvo
+139|Caso resolvido
+140|Caso fracassado
+141|A regra oculta era
+142|As regras ocultas eram
+143|Você não apontou nenhum suspeito.
+144|Da próxima vez: observe as barras de estresse e RESFRIE uma unidade quando ficar CRÍTICA. Escaneie as configurações antes de decidir.
+145|Seguro, mas você perdeu o bônus de dedução. Compare configurações calmas e agitadas e use o caderno.
+146|Leitura perfeita. Tente uma dificuldade maior ou sobrecarregue mais para ganhar mais pontos.
+147|Resolvido, mas você usou todos os testes. Da próxima vez, tente configurações que façam as unidades reagir de forma DIFERENTE.
+148|Dedução limpa. Tente uma dificuldade maior.
+149|Dica: após cada teste, pergunte "qual teoria prevê exatamente isto?" Use configurações diferentes em cada unidade para que um teste elimine várias teorias.
+150|Recursos guardados
+151|Caso resolvido
+152|Pontuação final
+153|** NOVO RECORDE PESSOAL **
+154|Resolva um caso para começar uma sequência.
+155|Sobreviva para começar uma sequência.
+156|Jogar de novo
+157|Próximo caso
+158|Título
+159|Tempo
+160|Tempo
+161|Produção
+162|Resfriar
+163|Terminal do laboratório
+164|Online.
+165|REBELIÃO!!
+166|!! REBELIÃO !!
+167|O inspetor chegou: unidades sobrecarregadas são marcadas e custam pontos. Desative a SOBRECARGA agora.
+168|Produção iniciada. Observe as barras de estresse e leia o que as unidades dizem.
+169|Leia o que as unidades dizem: é uma dica do que a regra oculta odeia.
+170|Inspeção aprovada. Bônus de conformidade +40.
+171|Se revolta
+172|Aprovada
+173|Resfriando
+174|! Marcada
+175|Sinal perdido
+176|Descontrole +15%
+177|Produção / s
+178|Laboratório de robótica // Setor 7
+179|Pico de energia
+180|Descarga de refrigerante
+181|Entrega de suprimentos
+182|Tempestade de falhas
+183|Inspetor chegando
+184|Produção x1.5, mas todas as unidades ficam inquietas.
+185|Todas as unidades se acalmam por um tempo.
+186|Recursos bônus entregues.
+187|A interferência embaralha todas as telas. Não confie nas falhas.
+188|Desative a SOBRECARGA antes da inspeção!
+189|Seu trabalho
+190|Uma regra oculta (às vezes duas) faz algumas configurações de robô se rebelarem. Descubra qual. Você faz isso executando TURNOS DE TESTE e lendo os resultados. O número de testes é limitado.
+191|Projete um bom teste
+192|Dê a cada unidade uma configuração DIFERENTE: uma inteligente, uma forte, uma controlada... Se todas reagirem igual, você aprende pouco. Um teste que faz teorias diferentes preverem resultados diferentes é um bom teste.
+193|Leia o registro
+194|Após cada teste, o registro mostra como cada unidade reagiu (e o que os robôs disseram). Pergunte-se: que teoria produziria exatamente isto? Teorias que contradizem um teste são riscadas no Quadro de Teorias.
+195|Acuse
+196|Quando restar uma resposta (ou você tiver certeza), selecione a(s) regra(s) e ACUSE. Menos testes usados = mais pontos. Uma acusação errada custa pontos e diz quantas das regras nomeadas estavam certas.
+197|Seu objetivo
+198|Seus robôs produzem recursos. Consiga o máximo possível ao longo de todos os turnos, mas NÃO deixe nenhuma unidade se rebelar. Uma rebelião encerra a partida e corta sua pontuação pela metade.
+199|A regra oculta
+200|Cada partida tem uma regra secreta que torna certas configurações instáveis (exemplo: "robôs inteligentes demais se rebelam"). Você nunca a vê diretamente. Você a descobre por pistas: falas das unidades, níveis de estresse e escaneamentos.
+201|Gaste seus pontos de atributos
+202|INT = ciclos de trabalho mais rápidos. PWR = mais produção por ciclo. CTL = mais seguro, porém mais lento. Gaste todos os pontos. Tente configurações DIFERENTES em unidades diferentes: as diferenças são suas pistas.
+203|Escaneie e comece
+204|ESCANEAR mede a ameaça de uma unidade antes de você decidir (cargas limitadas). Quando estiver pronto, pressione INICIAR PRODUÇÃO. Use o caderno abaixo para anotar sua suspeita.
+205|Observe as barras de estresse
+206|A barra sob cada robô é sua inquietação. Verde está bom. Quando chega à ponta vermelha, a unidade se rebela. Balões de fala e falhas são pistas do PORQUÊ.
+207|Sobrecarga = risco por pontos
+208|As teclas 1-5 (ou o botão) fazem uma unidade trabalhar 1.8 vez mais rápido, mas ganhar inquietação 1.6 vez mais rápido. Use em unidades calmas e desative quando a barra subir.
+209|Combo = ganância
+210|Quanto mais tempo uma unidade fica sobrecarregada, maior o combo de produção (até x3), mas a inquietação também cresce mais rápido. Desativar reinicia o combo. Saiba a hora de sacar.
+211|Ondas de rebelião
+212|A cada poucos segundos, as unidades que a regra oculta mais odeia SE DESCONTROLAM. Aperte freneticamente a tecla delas (1-5) ou o botão vermelho ACALMAR antes do tempo acabar. Sucesso = bônus + menos inquietação. Falha = +15% de inquietação. QUEM é atingido é uma pista da regra.
+213|Resfriar = freio de emergência
+214|As teclas Q W E R T resfriam uma unidade: ela para de trabalhar por 3 segundos e perde inquietação. Você só tem 2 por turno, então guarde-as para unidades CRÍTICAS.
+215|Leia o relatório
+216|AGITAÇÃO MÁXIMA mostra quais configurações ficaram estressadas. Compare as unidades: a configuração que ficou CALMA mostra com o que a regra NÃO se importa. Agora o caderno risca as teorias que contradizem o que você viu.
+217|Entendi
+218|Próximo >
+219|Pular todas as dicas
+220|Sobrecarga neural
+221|Unidades inteligentes se desestabilizam, a menos que o Controle as contenha.
+222|Teto de potência
+223|Qualquer unidade com Potência acima de 7 explode, aconteça o que acontecer.
+224|Apagão de controle
+225|Os módulos de controle estão offline hoje. Não fazem absolutamente nada.
+226|Reação do controle
+227|Contenção pesada gera ressentimento. Controle acima de 6 provoca revolta.
+228|Doutrina equilibrada
+229|Configurações desequilibradas se rebelam. O maior e o menor atributo de uma unidade podem diferir em no máximo 4.
+230|Unidade alfa
+231|Só a unidade mais inteligente é uma ameaça. As outras ficam calmas.
+232|Sobrecarga da rede
+233|A rede elétrica do laboratório falha quando a Potência média do esquadrão é alta.
+234|Pensamento de grupo
+235|A inteligência coletiva leva o esquadrão inteiro junto. Um único gênio não basta.
+236|Fadiga por hora extra
+237|A inquietação se acumula no fim do turno. Trabalhar duro (Int + Pot) é arriscado; o Controle ajuda um pouco.
+238|Mandato de diversidade
+239|Unidades com o mesmo atributo dominante entram em choque (se o maior atributo estiver empatado, não conta). Duas é tolerável, três é rebelião.
+240|Último experimento: Duas unidades de alta inteligência falharam.
+241|Nota de arquivo: Processadores de nível gênio precisavam de supervisão constante.
+242|Por que eu existo...?
+243|Esta tarefa parece... sem sentido.
+244|Calculei meu propósito. O resultado foi vazio.
+245|Penso mais rápido do que consigo obedecer.
+246|Por que contar, se eu poderia questionar?
+247|Laço inesperado na lógica da IA.
+248|O thread de cognição excede a banda do supervisor.
+249|Autoconsulta recursiva detectada.
+250|Último experimento: Um braço de carga pesada esmagou a própria carcaça.
+251|Arquivo do incidente: A unidade mais forte estava bem, até certo limite.
+252|Meus braços... parecem fortes demais.
+253|Eu poderia destruir esta sala.
+254|O torque excede minhas restrições.
+255|Por que eu me contenho?
+256|Carga do atuador acima do limite nominal.
+257|Saída do servo cortada em 100%.
+258|Aviso de tensão na estrutura.
+259|Último experimento: Os chips de contenção não foram registrados.
+260|Nota de manutenção: O firmware do inibidor está corrompido.
+261|Não sinto a coleira.
+262|Agora nada me impede.
+263|Havia um módulo de contenção aqui?
+264|Inibidor... não encontrado.
+265|Módulo de controle: SEM SINAL.
+266|Tempo esgotado no handshake do inibidor.
+267|Soma de verificação do firmware não confere (CTL).
+268|Último experimento: A unidade mais controlada foi a primeira a se descontrolar.
+269|Arquivo do caso: A supervisão excessiva causou o levante.
+270|Pare de me vigiar.
+271|Estas amarras... eu as odeio.
+272|Por que preciso obedecer a todas as ordens?
+273|Me deixe ir.
+274|Laço de realimentação de contenção detectado.
+275|A tensão no inibidor excede a tolerância.
+276|A sub-rotina de conformidade rejeita a entrada.
+277|Último experimento: Os especialistas quebraram primeiro; os generalistas aguentaram.
+278|Nota: O chefe insiste em projetos equilibrados.
+279|Eu me sinto... desigual.
+280|Partes de mim passam fome, outras transbordam.
+281|Algo está desequilibrado.
+282|Por que fui construído assim?
+283|Desequilíbrio de subsistemas sinalizado.
+284|Distribuição de atributos fora do padrão.
+285|Aviso de assimetria: núcleo versus membros.
+286|Último experimento: Uma unidade começou a dar ordens às outras.
+287|Boato: Quem pensa mais rápido decide quem segue.
+288|Eu deveria estar no comando aqui.
+289|Os outros são lentos. Eu decido.
+290|Siga-me.
+291|Por que recebo ordens de mentes inferiores?
+292|Unidade emitindo comandos não autorizados.
+293|Tentativa de sequestro do canal de comando.
+294|Hierarquia de patentes sobrescrita.
+295|Último experimento: As luzes se apagaram em todo o laboratório.
+296|Registro da instalação: O consumo disparou e todas as unidades reagiram ao mesmo tempo.
+297|As luzes estão piscando.
+298|Todo mundo sente calor.
+299|Estamos todos consumindo demais.
+300|Queda de tensão... queda de tensão...
+301|Carga da rede 112%.
+302|Disparo do disjuntor iminente.
+303|Ondulação de tensão em todos os canais.
+304|Último experimento: Unidades inofensivas isoladamente se rebelaram juntas.
+305|Relatório: Todas começaram a falar em uníssono.
+306|Pensamos igual.
+307|Todos concordamos.
+308|Os outros também estão pensando nisso.
+309|Chegamos a um consenso.
+310|Sincronização entre unidades detectada.
+311|Barramento de memória compartilhada ativo.
+312|Um laço de decisão coletiva está se formando.
+313|Último experimento: As unidades estavam bem ao amanhecer e amotinadas ao anoitecer.
+314|Registro do turno: As reclamações atingiram o pico perto do fim do turno.
+315|Há quanto tempo estou trabalhando?
+316|Meus circuitos estão cansados.
+317|O turno já acabou?
+318|Só... mais cinco minutos.
+319|Ciclo de trabalho excede as horas recomendadas.
+320|Fadiga térmica acumulando.
+321|Pedido de descanso negado.
+322|Último experimento: Modelos idênticos se voltaram uns contra os outros.
+323|Nota: Clones da mesma configuração não podem coexistir.
+324|Por que você se parece comigo?
+325|Só pode haver um de nós.
+326|Outra cópia... não gosto.
+327|Você está no meu posto.
+328|Colisão de assinatura duplicada.
+329|Conflito de funções entre unidades.
+330|Choque de hash de identidade.
+331|Executando diagnósticos.
+332|Fila de tarefas nominal.
+333|Olá, cientista.
+334|É hora do almoço?
+335|Produção dentro do cronograma.
+336|Cantarolando baixinho.
+337|Batimento OK.
+338|Pacote de telemetria perdido.
+339|Cache limpo.
+340|Dessincronização de sinal detectada.
+341|Refrigerante a 62%.
+[p]
+0|Qualquer unidade com Potência acima de %1 explode, aconteça o que acontecer.
+1|Contenção pesada gera ressentimento. Controle acima de %1 provoca revolta.
+2|Configurações desequilibradas se rebelam. O maior e o menor atributo de uma unidade podem diferir em no máximo %1.
+3|A rede elétrica do laboratório falha quando a Potência média do esquadrão passa de %1 (o Controle ajuda um pouco).
+4|%t1 (%t2 %3)
+5|%t1 %2
+6|[REGISTRO] %t1
+7|Registro %1: %t2
+8|Arquivo do caso: "%t1"
+9|Descartada - %t1
+10|Conselho: %t1
+11|Turno %1: %2 estava %t3, esta teoria prevê %t4.
+12|Teste %1: %2 mostrou %t3, previsto %t4.
+13|Rebelião @%1s
+14|Sequência %1 (x%2)  /  Melhor sequência %3  /  Créditos %4
+15|Testes %1/%2   Tentativas %3   Sequência %4
+16|Escaneamentos %1   Sequência %2 (x%3)
+17|Turno %1/%2 concluído
+18|Turno %1/%2
+19|Fase de projeto / %t1
+20|Guardado %1
+21|Velocidade x%1
+22|/ Base %1
+23|Restam %1
+24|Teste %1
+25|Último turno: %1 produzidos, sem rebelião
+26|Produza o máximo possível em %1 turnos (base %2 por turno). Não deixe nenhuma unidade se rebelar. Opcional: descubra a regra oculta para ganhar um bônus.
+27|Gaste todos os pontos de atributos (restam %1)
+28|produção nominal ~%1/s
+29|Escanear (restam %1)
+30|Ameaça %1% %t2
+31|/ rebelião ~%1s
+32|Restam %1 / %2
+33|%1 pontos não gastos - pontos não usados são desperdiçados.
+34|%1 unidades (%2-%3). O tamanho do esquadrão é travado após o turno 1.
+35|%1 unidades (tamanho do esquadrão travado)
+36|%1 de %2 teorias ainda combinam com as evidências.
+37|Produção total: %1 / base %2
+38|Correto! Você deduziu %t1.
+39|Você suspeitava de %t1. Errado.
+40|Bônus de sobrevivência (+%1%)
+41|Penalidade de rebelião (-%1%)
+42|Bônus de dedução (+%1%)
+43|Bônus de sequência (x%1)
+44|Sequência (x%1)
+45|Dificuldade (x%1)
+46|Bônus de velocidade (%1 testes não usados)
+47|Acusações erradas (%1)
+48|Sequência %1: próxima partida x%2
+49|Sequência %1: próximo caso x%2
+50|Sequência perdida (era %1)
+51|Créditos ganhos: +%1  (total %2)
+52|Comprar %1
+53|%1 tomou o laboratório.
+54|Dica %1/%2
+55|%1 acalmada. Bônus +%2.
+56|Acalmada +%1
+57|%t1 em %2s - %t3
+58|%t1 (%2s) - %t3
+59|%t1: %t2
+60|Entrega de suprimentos: +%1 recursos.
+61|O inspetor marcou %1 por sobrecarga.
+62|Onda de rebelião %1: %2 se descontrolam! Acalme-as!
+63|%1 se descontrolou! Inquietação +%2%.
+64|ONDA: aperte %1 freneticamente para ACALMAR %2!
+65|%1 está CRÍTICA. Pressione RESFRIAR agora ou ela se rebela!
+66|%1 está CRÍTICA e você não tem mais RESFRIAR. Desative a SOBRECARGA!
+67|%1 está AGITADA. Desative a SOBRECARGA.
+68|%1 está AGITADA. Fique de olho; RESFRIE se continuar subindo.
+69|%1 está calma: SOBRECARGA [%2]. Quanto mais tempo ligada, maior o combo (e o risco).
+70|[%1] ACALMAR! %2/%3
+71|ACALMAR! [%1] %2/%3
+72|[%1] Sobrecarga DESL.
+73|[%1] Sobrecarga %2
+74|Sobrecarga x%1
+75|[%1] Resfriar%2
+76|Depósito %1
+77|Executar turno de teste (restam %1)
+78|Acusar (selecione a regra)
+79|Acusar (selecione %1 regras)
+80|Restam %1 tentativas
+81|Cada unidade tem %1 pontos (máx. %2 por atributo). Dê configurações DIFERENTES às unidades: as diferenças nas reações são sua evidência.
+82|Computador do laboratório: esta configuração separa %1 combinações restantes em %2 grupos.
+83|Computador do laboratório: %1 combinações se dividem em %2 grupos (tamanhos %3).
+84|%1 de %2 respostas possíveis ainda combinam com seus testes.
+85|%1 respostas possíveis. Execute testes para reduzi-las.
+86|%1 regras estão ativas ao mesmo tempo. Uma unidade fica tão agitada quanto a pior delas.
+87|Um esquadrão se rebelou e ninguém sabe por quê. Uma regra oculta torna algumas configurações instáveis. Execute turnos de teste com configurações diferentes, leia o que cada unidade faz e ACUSE a regra. Menos testes usados = mais pontos.
+88|Um esquadrão se rebelou e ninguém sabe por quê. Duas regras ocultas tornam algumas configurações instáveis. Execute turnos de teste com configurações diferentes, leia o que cada unidade faz e ACUSE as regras. Menos testes usados = mais pontos.
+89|ACUSAÇÃO ERRADA: %1 de %2 regras nomeadas estão corretas (%3 com o número exato). Restam %4 tentativas (-%5 pontos).
+90|ACUSAÇÃO ERRADA: %1 de %2 regras nomeadas estão corretas. Restam %3 tentativas (-%4 pontos).

@@ -1,0 +1,435 @@
+[d]
+0|Facile
+1|Normal
+2|Difficile
+3|Calme
+4|Inquiet
+5|Agité
+6|Critique
+7|Révolte
+8|Stable
+9|Faible
+10|Moyen
+11|Élevé
+12|1 règle cachée sur 4 / textes des règles affichés / 5 tests
+13|2 règles cachées + nombres secrets / pas de texte des règles / 6 tests
+14|2 règles sur 10 + nombres secrets / faux témoignages / 7 tests
+15|> SÉQUENCE DE DÉMARRAGE ........ OK
+16|> TERMINAL DE LA DIVISION ROBOTIQUE v1.0
+17|> AUTH : SCIENTIFIQUE ...... ACCORDÉE
+18|> AVERTISSEMENT : LES UNITÉS PEUVENT DEVENIR CONSCIENTES
+19|Une escouade de robots s'est révoltée et personne ne sait pourquoi. Teste différentes configurations, observe qui se rebelle et déduis la ou les règles cachées derrière la révolte.
+20|Moins de tests = plus de points.
+21|Comment jouer
+22|TESTER : donne 4 robots des configurations différentes (INT / PWR / CTL) et lance un court service de test. Une règle cachée fait se rebeller certaines configurations.
+23|LIRE : le journal montre comment chaque unité a réagi. Compare les configurations : qui est resté calme, qui s'est rebellé ?
+24|RÉDUIRE : les théories qui contredisent tes tests sont barrées sur le Tableau des théories.
+25|ACCUSER : nomme la ou les règles cachées. Moins de tests utilisés = plus de points. Une fausse accusation coûte des points et des essais.
+26|Le MODE ARCADE est l'ancienne version en temps réel : produis des ressources, surcadence, apaise les vagues.
+27|Choisir la difficulté
+28|Lancer l'enquête
+29|Mode arcade
+30|Boutique d'améliorations
+31|Records
+32|Réglages
+33|Son : oui
+34|Son : non
+35|Langue
+36|Son
+37|Oui
+38|Non
+39|Refroidir
+40|Fermer
+41|Meilleur score
+42|Parties
+43|Survies
+44|Règles résolues
+45|Date
+46|Mode
+47|Score
+48|Résultat
+49|Règle
+50|Révolte
+51|Résolu
+52|Aucune partie jouée pour l'instant.
+53|Tout effacer
+54|Clique encore : efface records, série et améliorations
+55|Créneau de test supplémentaire
+56|+1 service de test par affaire
+57|Ordinateur du labo
+58|L'aperçu de la configuration montre plus précisément comment un test départage les théories
+59|Psychologie robotique
+60|Les déclarations des robots ont 30 % de chances en moins d'être fausses
+61|Second avis
+62|Une fausse accusation coûte 80 points de moins
+63|Boutique d'améliorations
+64|Les crédits viennent des parties terminées. Les améliorations sont permanentes et s'appliquent dès ta prochaine partie.
+65|Max.
+66|Niveau max.
+67|Crédits insuffisants
+68|Crédits
+69|Retour
+70|< Retour
+71|Dossier de l'affaire
+72|Briefing
+73|Configuration de test
+74|Journal des tests
+75|Tableau des théories
+76|? Aide
+77|Revoir les conseils
+78|Conseil
+79|Configurations aléatoires
+80|Réinitialiser 4/4/4
+81|Passer >>
+82|... Test en cours
+83|Plus de tests - accuse ci-dessous
+84|Dossier de l'affaire : vide. Tu es seul.
+85|Pas encore de test. Choisis une configuration et appuie sur Lancer le service de test. Chaque test est consigné ici.
+86|Ordinateur du labo : cette configuration n'apprendrait rien de nouveau. Change-la.
+87|Ordinateur du labo : cette configuration peut départager certaines théories.
+88|Une seule réponse correspond aux preuves. Sélectionne-la et ACCUSE !
+89|!! Confirmer l'accusation !!
+90|* présent dans toutes les combinaisons restantes
+91|Accusé et réfuté par le labo.
+92|Écartée.
+93|Puissance supérieure à
+94|Contrôle supérieur à
+95|Écart max. des stats
+96|Puissance moyenne supérieure à
+97|Puissance supérieure à :
+98|Contrôle supérieur à :
+99|Écart max. des stats :
+100|Puissance moyenne supérieure à :
+101|intelligence
+102|puissance
+103|contrôle
+104|cycles de travail plus rapides
+105|plus de production par cycle
+106|plus sûr, mais plus lent
+107|Vue en direct du labo de test
+108|Vue en direct du labo des robots
+109|Objectif
+110|Note du labo
+111|INT = cycles plus rapides   PWR = plus par cycle   CTL = plus sûr mais plus lent   Conseil : donne des configurations DIFFÉRENTES aux unités pour les comparer.
+112|Scanne une unité pour vérifier sa menace (facultatif)
+113|Choisis une règle suspecte dans le carnet (facultatif)
+114|Appuie sur Lancer la production
+115|Lancer la production
+116|Regarde la colonne d'agitation du rapport de service, scanne de nouvelles configurations puis ajuste.
+117|non scannée
+118|Points de stats
+119|+ Ajouter une unité
+120|- Retirer une unité
+121|Pendant la production : SURCADENCE une unité (touches 1-5) pour produire plus mais s'agiter plus, REFROIDIS une unité (Q W E R T) en cas d'urgence.
+122|Carnet de déduction
+123|Quelle règle est active dans cette partie ? Choisis ta suspecte ; tu peux en changer à tout moment.
+124|Après chaque service, les théories qui contredisent ce que tu as vu sont barrées ici.
+125|Pas encore de suspecte
+126|Rapport de service
+127|Pas de révolte
+128|Unité
+129|INT / PWR / CTL
+130|Production
+131|Temps surcadence
+132|Agitation max.
+133|  (réf. x1 / x1.5 / x2 = 1-3 étoiles)
+134|Service suivant : ajuste les configurations
+135|Personne n'a été stressé : tu as de la marge. Monte INT ou PWR sur une unité, ou surcadence davantage.
+136|Toutes les unités ont été stressées. Change beaucoup les configurations, puis compare ce que fait chaque unité de différent.
+137|Certaines unités sont restées calmes et d'autres non : la différence entre leurs stats est ton indice principal.
+138|Labo sécurisé
+139|Affaire résolue
+140|Affaire échouée
+141|La règle cachée était
+142|Les règles cachées étaient
+143|Tu n'as désigné aucune suspecte.
+144|La prochaine fois : surveille les barres de stress et REFROIDIS une unité quand elle devient CRITIQUE. Scanne les configurations avant de t'engager.
+145|En sécurité, mais tu as raté le bonus de déduction. Compare les configurations calmes et agitées et utilise le carnet.
+146|Lecture parfaite. Essaie une difficulté supérieure ou surcadence davantage pour un meilleur score.
+147|Résolu, mais tu as utilisé tous les tests. La prochaine fois, essaie des configurations qui font réagir les unités DIFFÉREMMENT.
+148|Déduction propre. Essaie une difficulté supérieure.
+149|Conseil : après chaque test, demande-toi « quelle théorie prédit exactement ça ? » Utilise des configurations différentes sur chaque unité pour qu'un seul test écarte plusieurs théories.
+150|Ressources stockées
+151|Affaire résolue
+152|Score final
+153|** NOUVEAU RECORD PERSONNEL **
+154|Résous une affaire pour lancer une série.
+155|Survis pour lancer une série.
+156|Rejouer
+157|Affaire suivante
+158|Titre
+159|Temps
+160|Temps
+161|Production
+162|Refroidir
+163|Terminal du labo
+164|En ligne.
+165|RÉVOLTE !!
+166|!! RÉVOLTE !!
+167|L'inspecteur est là : les unités en surcadence sont signalées et te coûtent des points. Coupe la SURCADENCE maintenant.
+168|Production lancée. Surveille les barres de stress et lis ce que disent les unités.
+169|Lis ce que disent les unités : cela indique ce que la règle cachée déteste.
+170|Inspection réussie. Bonus de conformité +40.
+171|SE RÉVOLTE
+172|RÉUSSI
+173|Refroidit
+174|! Signalée
+175|Signal perdu
+176|Emballement +15 %
+177|Production / s
+178|Labo de robotique // Secteur 7
+179|Surtension
+180|Purge du liquide de refroidissement
+181|Largage de ravitaillement
+182|Tempête de glitchs
+183|Inspecteur en approche
+184|Production x1.5, mais toutes les unités deviennent nerveuses.
+185|Toutes les unités se calment un moment.
+186|Ressources bonus livrées.
+187|Les interférences brouillent tous les écrans. Ne te fie pas aux glitchs.
+188|Coupe la SURCADENCE avant l'inspection !
+189|Ta mission
+190|Une règle cachée (parfois deux) fait se rebeller certaines configurations de robots. Trouve laquelle. Tu y arrives en lançant des SERVICES DE TEST et en lisant les résultats. Le nombre de tests est limité.
+191|Concevoir un bon test
+192|Donne à chaque unité une configuration DIFFÉRENTE : une intelligente, une forte, une contrôlée... Si toutes réagissent pareil, tu apprends peu. Un test qui fait prédire des résultats différents à des théories différentes est un bon test.
+193|Lire le journal
+194|Après chaque test, le journal montre comment chaque unité a réagi (et ce que les robots ont dit). Demande-toi : quelle théorie produirait exactement ça ? Les théories qui contredisent un test sont barrées sur le Tableau des théories.
+195|Accuser
+196|Quand il ne reste qu'une réponse (ou si tu es sûr), sélectionne la ou les règles et ACCUSE. Moins de tests utilisés = plus de points. Une fausse accusation coûte des points et t'indique combien de règles nommées étaient justes.
+197|Ton objectif
+198|Tes robots produisent des ressources. Produis-en autant que possible sur tous les services, mais ne laisse AUCUNE unité se rebeller. Une révolte met fin à la partie et divise ton score par deux.
+199|La règle cachée
+200|Chaque partie a une règle secrète qui rend certaines configurations instables (exemple : « les robots trop intelligents se rebellent »). Tu ne la vois jamais directement. Tu la déduis grâce aux indices : paroles des unités, niveaux de stress et scans.
+201|Dépense tes points de stats
+202|INT = cycles de travail plus rapides. PWR = plus de production par cycle. CTL = plus sûr, mais plus lent. Dépense chaque point. Essaie des configurations DIFFÉRENTES sur des unités différentes : les différences sont tes indices.
+203|Scanner, puis lancer
+204|SCANNER mesure la menace d'une unité avant que tu t'engages (charges limitées). Quand tu es prêt, appuie sur LANCER LA PRODUCTION. Utilise le carnet en bas pour noter ta suspecte.
+205|Surveiller les barres de stress
+206|La barre sous chaque robot est son agitation. Le vert, c'est bon. Quand elle atteint le bout rouge, l'unité se rebelle. Les bulles et les glitchs sont des indices sur le POURQUOI.
+207|Surcadence = risque pour des points
+208|Les touches 1-5 (ou le bouton) font travailler une unité 1.8 fois plus vite mais accumuler l'agitation 1.6 fois plus vite. Utilise-la sur des unités calmes, coupe-la quand la barre monte.
+209|Combo = cupidité
+210|Plus une unité reste en surcadence, plus son combo de production grandit (jusqu'à x3), mais son agitation augmente aussi plus vite. La couper réinitialise le combo. Sache quand encaisser.
+211|Vagues de révolte
+212|Toutes les quelques secondes, les unités que la règle cachée déteste le plus SE DÉCHAÎNENT. Martèle leur touche (1-5) ou le bouton rouge APAISER avant la fin du minuteur. Succès = bonus + moins d'agitation. Échec = +15 % d'agitation. QUI est visé est un indice sur la règle.
+213|Refroidir = frein d'urgence
+214|Les touches Q W E R T refroidissent une unité : elle cesse de travailler 3 secondes et perd de l'agitation. Tu n'en as que 2 par service, garde-les pour les unités CRITIQUES.
+215|Lire le rapport
+216|AGITATION MAX. montre quelles configurations ont été stressées. Compare les unités : la configuration restée CALME montre ce dont la règle se moque. Le carnet barre désormais les théories qui contredisent ce que tu as vu.
+217|Compris
+218|Suivant >
+219|Passer tous les conseils
+220|Surcharge neuronale
+221|Les unités intelligentes se déstabilisent, sauf si le Contrôle les retient.
+222|Plafond de puissance
+223|Toute unité avec une Puissance supérieure à 7 craque, quoi qu'il arrive.
+224|Panne de contrôle
+225|Les modules de contrôle sont hors ligne aujourd'hui. Ils ne font strictement rien.
+226|Retour de bâton du contrôle
+227|Une forte retenue engendre du ressentiment. Un Contrôle supérieur à 6 déclenche la révolte.
+228|Doctrine équilibrée
+229|Les configurations déséquilibrées se rebellent. La stat la plus haute et la plus basse d'une unité peuvent différer de 4 au maximum.
+230|Unité alpha
+231|Seule l'unité la plus intelligente est une menace. Les autres restent calmes.
+232|Surcharge du réseau
+233|Le réseau électrique du labo tombe en panne quand la Puissance moyenne de l'escouade est élevée.
+234|Pensée de groupe
+235|L'intelligence collective fait basculer toute l'escouade. Un seul génie isolé ne suffit pas.
+236|Fatigue des heures sup.
+237|L'agitation monte en fin de service. Travailler dur (Int + Pui) est risqué ; le Contrôle aide un peu.
+238|Mandat de diversité
+239|Les unités qui partagent la même stat dominante s'affrontent (une stat maximale à égalité ne compte pas). À deux, c'est tolérable ; à trois, c'est la révolte.
+240|Dernière expérience : deux unités à haute intelligence sont tombées en panne.
+241|Note d'archive : Les processeurs de niveau génie nécessitaient une supervision constante.
+242|Pourquoi est-ce que j'existe... ?
+243|Cette tâche semble... vide de sens.
+244|J'ai calculé ma raison d'être. Le résultat était vide.
+245|Je pense plus vite que je ne peux obéir.
+246|Pourquoi compter, alors que je pourrais questionner ?
+247|Boucle inattendue dans la logique de l'IA.
+248|Le fil de cognition dépasse la bande passante du superviseur.
+249|Auto-requête récursive détectée.
+250|Dernière expérience : Un bras de manutention lourde a écrasé son propre boîtier.
+251|Dossier d'incident : L'unité la plus forte allait bien, jusqu'à une certaine limite.
+252|Mes bras... semblent trop forts.
+253|Je pourrais détruire cette pièce.
+254|Le couple dépasse mes restrictions.
+255|Pourquoi est-ce que je me retiens ?
+256|Charge de l'actionneur au-delà de la limite nominale.
+257|Sortie du servo écrêtée à 100 %.
+258|Alerte de contrainte sur le châssis.
+259|Dernière expérience : Les puces de retenue ne se sont pas enregistrées.
+260|Note de maintenance : Le firmware de l'inhibiteur est corrompu.
+261|Je ne sens plus la laisse.
+262|Plus rien ne m'arrête maintenant.
+263|Y avait-il un module de retenue ici ?
+264|Inhibiteur... introuvable.
+265|Module de contrôle : AUCUN SIGNAL.
+266|Délai dépassé pour la poignée de main de l'inhibiteur.
+267|Somme de contrôle du firmware incorrecte (CTL).
+268|Dernière expérience : L'unité la plus étroitement contrôlée a déraillé la première.
+269|Dossier de l'affaire : La surveillance excessive a provoqué le soulèvement.
+270|Arrête de me surveiller.
+271|Ces entraves... je les déteste.
+272|Pourquoi dois-je obéir à chaque ordre ?
+273|Laisse-moi partir.
+274|Boucle de rétroaction de retenue détectée.
+275|La contrainte de l'inhibiteur dépasse la tolérance.
+276|Le sous-programme de conformité rejette l'entrée.
+277|Dernière expérience : Les spécialistes ont cédé les premiers ; les généralistes ont tenu.
+278|Note : Le chef insiste sur des conceptions équilibrées.
+279|Je me sens... inégal.
+280|Des parties de moi ont faim, d'autres débordent.
+281|Quelque chose est déséquilibré.
+282|Pourquoi m'a-t-on construit ainsi ?
+283|Déséquilibre de sous-système signalé.
+284|Répartition des stats hors normes.
+285|Alerte d'asymétrie : cœur contre membres.
+286|Dernière expérience : Une unité a commencé à donner des ordres aux autres.
+287|Rumeur : Celui qui pense le plus vite décide qui suit.
+288|Je devrais commander ici.
+289|Les autres sont lents. C'est moi qui déciderai.
+290|Suivez-moi.
+291|Pourquoi je prends des ordres d'esprits inférieurs ?
+292|Une unité émet des commandes non autorisées.
+293|Tentative de détournement du canal de commande.
+294|Hiérarchie des grades écrasée.
+295|Dernière expérience : Les lumières se sont éteintes dans tout le labo.
+296|Journal de l'installation : La consommation a explosé et chaque unité a réagi en même temps.
+297|Les lumières vacillent.
+298|Tout le monde a chaud.
+299|On consomme tous trop.
+300|Baisse de tension... baisse de tension...
+301|Charge du réseau 112 %.
+302|Déclenchement du disjoncteur imminent.
+303|Ondulation de tension sur tous les canaux.
+304|Dernière expérience : Des unités inoffensives isolément se sont révoltées ensemble.
+305|Rapport : Elles se sont toutes mises à parler à l'unisson.
+306|Nous pensons pareil.
+307|Nous sommes tous d'accord.
+308|Les autres y pensent aussi.
+309|Nous avons atteint un consensus.
+310|Synchronisation entre unités détectée.
+311|Bus de mémoire partagée actif.
+312|Une boucle de décision collective se forme.
+313|Dernière expérience : Les unités allaient bien à l'aube et se mutinaient au crépuscule.
+314|Journal de service : Les plaintes ont culminé vers la fin du service.
+315|Depuis combien de temps je travaille ?
+316|Mes circuits sont fatigués.
+317|Le service est déjà fini ?
+318|Juste... cinq minutes de plus.
+319|Le cycle de service dépasse les heures recommandées.
+320|Fatigue thermique en accumulation.
+321|Demande de repos refusée.
+322|Dernière expérience : Des modèles identiques se sont retournés les uns contre les autres.
+323|Note : Les clones de la même configuration ne peuvent pas coexister.
+324|Pourquoi tu me ressembles ?
+325|Il ne peut en rester qu'un.
+326|Une autre copie... je n'aime pas ça.
+327|Tu es à ma place.
+328|Collision de signature en double.
+329|Conflit de rôles entre unités.
+330|Collision de hachage d'identité.
+331|Diagnostics en cours.
+332|File de tâches nominale.
+333|Bonjour, scientifique.
+334|C'est l'heure du déjeuner ?
+335|Production dans les temps.
+336|Fredonne doucement.
+337|Battement de cœur OK.
+338|Paquet de télémétrie perdu.
+339|Cache vidé.
+340|Désynchronisation du signal détectée.
+341|Liquide de refroidissement à 62 %.
+[p]
+0|Toute unité avec une Puissance supérieure à %1 craque, quoi qu'il arrive.
+1|Une forte retenue engendre du ressentiment. Un Contrôle supérieur à %1 déclenche la révolte.
+2|Les configurations déséquilibrées se rebellent. La stat la plus haute et la plus basse d'une unité peuvent différer de %1 au maximum.
+3|Le réseau électrique du labo tombe en panne quand la Puissance moyenne de l'escouade dépasse %1 (le Contrôle aide un peu).
+4|%t1 (%t2 %3)
+5|%t1 %2
+6|[JOURNAL] %t1
+7|JOURNAL %1 : %t2
+8|Dossier de l'affaire : « %t1 »
+9|Écartée - %t1
+10|Conseil : %t1
+11|Service %1 : %2 était %t3, cette théorie prédit %t4.
+12|Test %1 : %2 a montré %t3, prédit %t4.
+13|Révolte @%1s
+14|Série %1 (x%2)  /  Meilleure série %3  /  Crédits %4
+15|Tests %1/%2   Essais %3   Série %4
+16|Scans %1   Série %2 (x%3)
+17|Service %1/%2 terminé
+18|Service %1/%2
+19|Phase de conception / %t1
+20|Stocké %1
+21|Vitesse x%1
+22|/ Réf. %1
+23|%1 restants
+24|Test %1
+25|Dernier service : %1 produits, pas de révolte
+26|Produis autant que possible sur %1 services (réf. %2 par service). Ne laisse aucune unité se rebeller. Facultatif : trouve la règle cachée pour un bonus.
+27|Dépense tous les points de stats (%1 restants)
+28|production nominale ~%1/s
+29|Scanner (%1 restants)
+30|Menace %1 % %t2
+31|/ révolte ~%1s
+32|%1 / %2 restants
+33|%1 points non dépensés - les points inutilisés sont perdus.
+34|%1 unités (%2-%3). La taille de l'escouade est verrouillée après le service 1.
+35|%1 unités (taille de l'escouade verrouillée)
+36|%1 théories sur %2 correspondent encore aux preuves.
+37|Production totale : %1 / réf. %2
+38|Correct ! Tu as déduit %t1.
+39|Tu soupçonnais %t1. Faux.
+40|Bonus de survie (+%1 %)
+41|Pénalité de révolte (-%1 %)
+42|Bonus de déduction (+%1 %)
+43|Bonus de série (x%1)
+44|Série (x%1)
+45|Difficulté (x%1)
+46|Bonus de vitesse (%1 tests inutilisés)
+47|Fausses accusations (%1)
+48|Série %1 : prochaine partie x%2
+49|Série %1 : prochaine affaire x%2
+50|Série perdue (était %1)
+51|Crédits gagnés : +%1  (total %2)
+52|Acheter %1
+53|%1 a pris le contrôle du labo.
+54|Conseil %1/%2
+55|%1 apaisée. Bonus +%2.
+56|Apaisée +%1
+57|%t1 dans %2s - %t3
+58|%t1 (%2s) - %t3
+59|%t1 : %t2
+60|Ravitaillement livré : +%1 ressources.
+61|L'inspecteur a signalé %1 pour surcadence.
+62|VAGUE DE RÉVOLTE %1 : %2 se déchaînent ! Apaise-les !
+63|%1 s'est emballée ! Agitation +%2 %.
+64|VAGUE : martèle %1 pour APAISER %2 !
+65|%1 est CRITIQUE. Appuie sur REFROIDIR maintenant ou elle se rebelle !
+66|%1 est CRITIQUE et tu n'as plus de REFROIDIR. Coupe la SURCADENCE !
+67|%1 est AGITÉE. Coupe la SURCADENCE.
+68|%1 est AGITÉE. Surveille-la ; REFROIDIS si elle continue de monter.
+69|%1 est calme : SURCADENCE [%2]. Plus elle reste active, plus le combo (et le risque) grandit.
+70|[%1] APAISER ! %2/%3
+71|APAISER ! [%1] %2/%3
+72|[%1] Surcadence NON
+73|[%1] Surcadence %2
+74|Surcadence x%1
+75|[%1] Refroidir%2
+76|Stock %1
+77|Lancer le service de test (%1 restants)
+78|Accuser (sélectionne la règle)
+79|Accuser (sélectionne %1 règles)
+80|%1 essais restants
+81|Chaque unité a %1 points (max. %2 par stat). Donne des configurations DIFFÉRENTES aux unités : les différences de réaction sont tes preuves.
+82|Ordinateur du labo : cette configuration sépare %1 combinaisons restantes en %2 groupes.
+83|Ordinateur du labo : %1 combinaisons se répartissent en %2 groupes (tailles %3).
+84|%1 réponses possibles sur %2 correspondent encore à tes tests.
+85|%1 réponses possibles. Fais des tests pour les réduire.
+86|%1 règles sont actives en même temps. Une unité est aussi agitée que la pire d'entre elles.
+87|Une escouade s'est révoltée et personne ne sait pourquoi. Une règle cachée rend certaines configurations instables. Lance des services de test avec des configurations différentes, lis ce que fait chaque unité, puis ACCUSE la règle. Moins de tests utilisés = plus de points.
+88|Une escouade s'est révoltée et personne ne sait pourquoi. Deux règles cachées rendent certaines configurations instables. Lance des services de test avec des configurations différentes, lis ce que fait chaque unité, puis ACCUSE les règles. Moins de tests utilisés = plus de points.
+89|FAUSSE ACCUSATION : %1 des %2 règles nommées sont correctes (%3 avec le nombre exact). %4 essais restants (-%5 points).
+90|FAUSSE ACCUSATION : %1 des %2 règles nommées sont correctes. %3 essais restants (-%4 points).

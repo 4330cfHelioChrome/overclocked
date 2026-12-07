@@ -11,6 +11,7 @@
 | Pricing | $0 or donate |
 | Uploads | `overclocked-html5.zip` -> check "This file will be played in the browser" |
 | Embed options | Viewport 960 x 600, Mobile friendly ON, Fullscreen button ON, Click to launch in fullscreen OFF, Automatically start on page load OFF, Scrollbars OFF |
+| Languages | English, Korean, Japanese, Chinese (Simplified), Spanish, Portuguese, German, French |
 | Genre | Puzzle |
 | Tags | deduction, puzzle, robots, hacking, terminal, retro, sci-fi, singleplayer, short, logic |
 | Community | Comments |

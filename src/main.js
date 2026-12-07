@@ -37,5 +37,4 @@ const app = {
   },
 };
 
-initI18n();
-app.go('title');
+initI18n().finally(() => app.go('title'));

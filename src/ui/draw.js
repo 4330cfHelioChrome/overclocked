@@ -365,19 +365,23 @@ export function drawRobot(ctx, o) {
 // ---------------------------------------------------------------- speech bubble
 export function drawBubble(ctx, x, y, text, alpha) {
   ctx.font = '12px ui-monospace, monospace';
-  const maxW = 150;
-  const words = tr(text).split(' ');
+  const maxW = 168;
+  const shownText = tr(text);
+  // CJK text has no spaces: wrap per character
+  const cjk = /[\u3000-\u9fff\uff00-\uffef]/.test(shownText);
+  const words = cjk ? Array.from(shownText) : shownText.split(' ');
+  const glue = cjk ? '' : ' ';
   const lines = [];
   let line = '';
   for (const word of words) {
-    const test = line ? `${line} ${word}` : word;
+    const test = line ? `${line}${glue}${word}` : word;
     if (ctx.measureText(test).width > maxW && line) {
       lines.push(line);
       line = word;
     } else line = test;
   }
   lines.push(line);
-  const shown = lines.slice(0, 3);
+  const shown = lines.slice(0, 4);
   const w = Math.min(maxW, Math.max(...shown.map((l) => ctx.measureText(l).width))) + 14;
   const h = shown.length * 15 + 10;
   const bx = Math.max(4, Math.min(W - w - 4, x - w / 2));

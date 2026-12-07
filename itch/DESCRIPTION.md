@@ -23,4 +23,4 @@ Build units, run test shifts, watch who revolts, and **deduce the hidden rule** 
 - Runs in the browser, desktop and phone. No install, no account, no network after load.
 - Sound is generated live (Web Audio); toggle on the title screen.
 - Short sessions.
-- English only for now.
+- 8 languages: English, 한국어, 日本語, 简体中文, Español, Português, Deutsch, Français (title screen > Settings).
