@@ -11,7 +11,7 @@ import { resetTips } from './coach.js';
 
 const BOOT = [
   '> BOOT SEQUENCE ........ OK',
-  '> ROBOTICS DIVISION TERMINAL v0.1',
+  '> ROBOTICS DIVISION TERMINAL v1.0',
   '> AUTH: SCIENTIST ...... GRANTED',
   '> WARNING: UNITS MAY BECOME SELF-AWARE',
 ];
