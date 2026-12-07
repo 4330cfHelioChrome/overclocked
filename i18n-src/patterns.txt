@@ -1,0 +1,91 @@
+0|Any unit with Power above %1 snaps, no matter what.
+1|Heavy restraint breeds resentment. Control above %1 triggers revolt.
+2|Lopsided builds rebel. A unit's highest and lowest stat may differ by %1 at most.
+3|The lab's power grid fails when the squad's average Power is above %1 (Control helps a little).
+4|%t1 (%t2 %3)
+5|%t1 %2
+6|[LOG] %t1
+7|LOG %1: %t2
+8|Case file: "%t1"
+9|RULED OUT - %t1
+10|Advice: %t1
+11|Shift %1: %2 was %t3, this theory predicts %t4.
+12|Trial %1: %2 showed %t3, predicted %t4.
+13|REBEL @%1s
+14|STREAK %1 (x%2)  /  BEST STREAK %3  /  CREDITS %4
+15|TESTS %1/%2   ATTEMPTS %3   STREAK %4
+16|SCANS %1   STREAK %2 (x%3)
+17|SHIFT %1/%2 COMPLETE
+18|SHIFT %1/%2
+19|DESIGN PHASE / %t1
+20|BANKED %1
+21|SPEED x%1
+22|/ PAR %1
+23|%1 left
+24|TEST %1
+25|LAST SHIFT: %1 produced, no rebellion
+26|Produce as much as possible over %1 shifts (par %2 per shift). Do not let any unit rebel. Optional: find the hidden rule for a bonus.
+27|Spend all stat points (%1 left)
+28|nominal output ~%1/s
+29|SCAN (%1 left)
+30|THREAT %1% %t2
+31|/ revolt ~%1s
+32|%1 / %2 left
+33|%1 points unspent - unused points are wasted.
+34|%1 units (%2-%3). Squad size is locked after shift 1.
+35|%1 units (squad size is locked)
+36|%1 of %2 theories still fit the evidence.
+37|Total produced: %1 / par %2
+38|Correct! You deduced %t1.
+39|You suspected %t1. Wrong.
+40|Survival bonus (+%1%)
+41|Rebellion penalty (-%1%)
+42|Deduction bonus (+%1%)
+43|Streak bonus (x%1)
+44|Streak (x%1)
+45|Difficulty (x%1)
+46|Speed bonus (%1 tests unused)
+47|Wrong accusations (%1)
+48|STREAK %1: next match x%2
+49|STREAK %1: next case x%2
+50|STREAK LOST (was %1)
+51|Credits earned: +%1  (total %2)
+52|BUY %1
+53|%1 has seized the lab.
+54|TIP %1/%2
+55|%1 soothed. Bonus +%2.
+56|CALMED +%1
+57|%t1 in %2s - %t3
+58|%t1 (%2s) - %t3
+59|%t1: %t2
+60|Supply drop delivered +%1 resources.
+61|Inspector flagged %1 for overclocking.
+62|REBELLION WAVE %1: %2 lashing out! Soothe them!
+63|%1 ran wild! Unrest +%2%.
+64|WAVE: mash %1 to SOOTHE %2!
+65|%1 is CRITICAL. Press COOL now or it rebels!
+66|%1 is CRITICAL and you have no COOL left. Turn OVERCLOCK off!
+67|%1 is AGITATED. Turn OVERCLOCK off.
+68|%1 is AGITATED. Watch it; COOL if it keeps climbing.
+69|%1 is calm: OVERCLOCK [%2]. The longer it stays on, the bigger the combo (and the risk).
+70|[%1] SOOTHE! %2/%3
+71|SOOTHE! [%1] %2/%3
+72|[%1] OVERCLOCK OFF
+73|[%1] OVERCLOCK %2
+74|OVERCLOCK x%1
+75|[%1] COOL%2
+76|STORAGE %1
+77|RUN TEST SHIFT (%1 left)
+78|ACCUSE (select the rule)
+79|ACCUSE (select %1 rules)
+80|%1 attempts left
+81|Each unit has %1 points (max %2 per stat). Give units DIFFERENT builds: the differences in their reactions are your evidence.
+82|LAB COMPUTER: this build separates %1 surviving combinations into %2 groups.
+83|LAB COMPUTER: %1 combinations split into %2 groups (sizes %3).
+84|%1 of %2 possible answers still fit your tests.
+85|%1 possible answers. Run tests to narrow them down.
+86|%1 rules are active at the same time. A unit is as agitated as the worst of them.
+87|A squad rebelled and nobody knows why. One hidden rule makes some builds unstable. Run test shifts with different builds, read what each unit does, then ACCUSE the rule. Fewer tests used = higher score.
+88|A squad rebelled and nobody knows why. Two hidden rules make some builds unstable. Run test shifts with different builds, read what each unit does, then ACCUSE the rules. Fewer tests used = higher score.
+89|WRONG ACCUSATION: %1 of %2 named rules are correct (%3 with the exact number). %4 attempts left (-%5 score).
+90|WRONG ACCUSATION: %1 of %2 named rules are correct. %3 attempts left (-%4 score).
