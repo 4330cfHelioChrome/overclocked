@@ -293,3 +293,15 @@ button, .chip, .suspect, .diff, input[type='range'] { touch-action: manipulation
 @media (prefers-reduced-motion: reduce) {
   #app.shake, body.red-alert #crt, .vignette.fast, .pulse-btn, .event-banner, .advice.bad, .blink, .btn.danger, .oc-btn.soothe, .trial.fresh { animation: none !important; }
 }
+
+/* ---------- keep the controls on screen in short windows (itch embed 960x600, phones in landscape) ---------- */
+@media (max-height: 800px) and (min-width: 700px) {
+  #app.screen-production { padding-top: 8px; gap: 8px; }
+  #app.screen-production .scene { width: min(100%, calc((100dvh - 330px) * 2.667)); min-width: 520px; margin: 0 auto; }
+  #app.screen-production .event-banner, #app.screen-production .advice { padding: 5px 10px; min-height: 0; }
+  #app.screen-production .topbar { padding: 5px 10px; }
+  #app.screen-production .cards.compact .card.live { padding: 6px 8px; gap: 3px; }
+  #app.screen-production .cards.compact .bubble { min-height: 1.4em; font-size: 12px; }
+  #app.screen-production .oc-btn { padding: 5px 6px; }
+  #app.screen-case .scene { width: min(100%, calc((100dvh - 260px) * 2.667)); min-width: 520px; margin: 0 auto; }
+}
