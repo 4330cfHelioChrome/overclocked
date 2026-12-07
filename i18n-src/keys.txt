@@ -1,0 +1,342 @@
+0|EASY
+1|NORMAL
+2|HARD
+3|CALM
+4|UNEASY
+5|AGITATED
+6|CRITICAL
+7|REBEL
+8|STABLE
+9|LOW
+10|MEDIUM
+11|HIGH
+12|1 hidden rule of 4 / rule texts shown / 5 tests
+13|2 hidden rules + secret numbers / no rule texts / 6 tests
+14|2 of 10 rules + secret numbers / decoy statements / 7 tests
+15|> BOOT SEQUENCE ........ OK
+16|> ROBOTICS DIVISION TERMINAL v1.0
+17|> AUTH: SCIENTIST ...... GRANTED
+18|> WARNING: UNITS MAY BECOME SELF-AWARE
+19|A robot squad rebelled and nobody knows why. Test different builds, watch who revolts, and deduce the hidden rule(s) behind the rebellion.
+20|Fewer tests = higher score.
+21|HOW TO PLAY
+22|TEST: give 4 robots different builds (INT / PWR / CTL) and run a short test shift. A hidden rule makes some builds rebel.
+23|READ: the log shows how each unit reacted. Compare builds: who stayed calm, who rebelled?
+24|NARROW: theories that contradict your tests get crossed out on the Theory Board.
+25|ACCUSE: name the hidden rule(s). Fewer tests used = higher score. A wrong accusation costs score and attempts.
+26|ARCADE MODE is the older real-time version: produce resources, overclock, soothe waves.
+27|SELECT DIFFICULTY
+28|START INVESTIGATION
+29|ARCADE MODE
+30|UPGRADE SHOP
+31|RECORDS
+32|SETTINGS
+33|SOUND: ON
+34|SOUND: OFF
+35|LANGUAGE
+36|SOUND
+37|ON
+38|OFF
+39|COOL
+40|CLOSE
+41|BEST SCORE
+42|MATCHES
+43|SURVIVED
+44|RULES SOLVED
+45|DATE
+46|MODE
+47|SCORE
+48|RESULT
+49|RULE
+50|REBELLION
+51|SOLVED
+52|No matches played yet.
+53|RESET ALL
+54|CLICK AGAIN: ERASE RECORDS, STREAK, UPGRADES
+55|EXTRA TEST SLOT
+56|+1 test shift per case
+57|LAB COMPUTER
+58|Build preview shows more about how a test splits the theories
+59|ROBOT PSYCHOLOGY
+60|Robot statements are 30% less likely to be decoys
+61|SECOND OPINION
+62|A wrong accusation costs 80 less score
+63|UPGRADE SHOP 
+64|Credits come from finished matches. Upgrades are permanent and apply to your next match.
+65|MAX
+66|MAX LEVEL
+67|NOT ENOUGH CREDITS
+68|CREDITS 
+69|BACK
+70|< BACK
+71|CASE FILE
+72|BRIEFING
+73|TEST BUILD
+74|TEST LOG
+75|THEORY BOARD
+76|? HELP
+77|Show tips again
+78|Tip
+79|RANDOM BUILDS
+80|RESET 4/4/4
+81|SKIP >>
+82|... TEST RUNNING
+83|NO TESTS LEFT - ACCUSE BELOW
+84|Case file: empty. You are on your own.
+85|No tests yet. Pick a build and press RUN TEST SHIFT. Every test is recorded here.
+86|LAB COMPUTER: this build would teach nothing new. Change it.
+87|LAB COMPUTER: this build can tell some theories apart.
+88|Only one answer fits the evidence. Select it and ACCUSE!
+89|!! CONFIRM ACCUSATION !!
+90|* appears in every surviving combination
+91|Accused and refuted by the lab.
+92|Ruled out.
+93|Power above
+94|Control above
+95|Max stat gap
+96|Avg Power above
+97|Power above:
+98|Control above:
+99|Max stat gap:
+100|Avg Power above:
+101|intelligence
+102|power
+103|control
+104|faster work cycles
+105|more output per cycle
+106|safer, but slower
+107|Live view of the test lab
+108|Live view of the robot lab
+109|OBJECTIVE
+110|LAB MEMO
+111|INT = faster cycles   PWR = more per cycle   CTL = safer but slower   Tip: give units DIFFERENT builds to compare them.
+112|Scan a unit to check its threat (optional)
+113|Pick a suspect rule in the notebook (optional)
+114|Press START PRODUCTION
+115|START PRODUCTION
+116|Check the agitation column in the shift report, scan new builds, then adjust.
+117|unscanned
+118|STAT POOL
+119|+ ADD UNIT
+120|- REMOVE UNIT
+121|During production: OVERCLOCK a unit (keys 1-5) for more output but more unrest, COOL a unit (Q W E R T) in an emergency.
+122|DEDUCTION NOTEBOOK
+123|Which rule is active this match? Pick your suspect; you can change it any time.
+124|After each shift, theories that contradict what you saw get crossed out here.
+125|NO SUSPECT YET
+126|SHIFT REPORT
+127|NO REBELLION
+128|UNIT
+129|INT / PWR / CTL
+130|OUTPUT
+131|OC TIME
+132|PEAK AGITATION
+133|  (par x1 / x1.5 / x2 = 1-3 stars)
+134|NEXT SHIFT: ADJUST BUILDS
+135|Nobody got stressed: you have room to push. Raise INT or PWR on a unit, or OVERCLOCK more.
+136|Every unit got stressed. Change builds a lot, then compare what each unit does differently.
+137|Some units stayed calm and some did not: the difference between their stats is your main clue.
+138|LAB SECURED
+139|CASE SOLVED
+140|CASE FAILED
+141|THE HIDDEN RULE WAS
+142|THE HIDDEN RULES WERE
+143|You named no suspect.
+144|Next time: watch the stress bars and COOL a unit when it turns CRITICAL. Scan builds before committing.
+145|Safe, but you missed the deduction bonus. Compare calm vs agitated builds and use the notebook.
+146|Perfect read. Try a harder difficulty or OVERCLOCK more for a bigger score.
+147|Solved, but you used every test. Try builds that make units react DIFFERENTLY next time.
+148|Clean deduction. Try a harder difficulty.
+149|Tip: after each test, ask "which theory predicts exactly this?" Use different builds on each unit so one test rules out several theories.
+150|Resources banked
+151|Case solved
+152|FINAL SCORE
+153|** NEW PERSONAL BEST **
+154|Solve a case to start a streak.
+155|Survive to start a streak.
+156|PLAY AGAIN
+157|NEXT CASE
+158|TITLE
+159|TIME
+160|TIME 
+161|OUTPUT 
+162|COOL 
+163|LAB TERMINAL
+164|Online.
+165|REBELLION !!
+166|!! REBELLION !!
+167|Inspector here: overclocked units get flagged and cost you score. Turn OVERCLOCK off now.
+168|Production started. Watch the stress bars and read what units say.
+169|Read the units' speech: it hints at what the hidden rule hates.
+170|Inspection passed. Compliance bonus +40.
+171|REVOLT
+172|PASS
+173|COOLING
+174|! FLAGGED
+175|SIGNAL LOST
+176|RAN WILD +15%
+177|OUTPUT / s
+178|ROBOTICS LAB // SECTOR 7
+179|POWER SURGE
+180|COOLANT FLUSH
+181|SUPPLY DROP
+182|GLITCH STORM
+183|INSPECTOR ARRIVING
+184|Output x1.5, but every unit gets restless.
+185|Every unit calms down for a while.
+186|Bonus resources delivered.
+187|Interference scrambles every display. Do not trust the glitches.
+188|Turn OVERCLOCK off before the inspection!
+189|YOUR JOB
+190|A hidden rule (sometimes two) makes some robot builds rebel. Find out which. You do it by running TEST SHIFTS and reading the results. You have a limited number of tests.
+191|DESIGN A GOOD TEST
+192|Give each unit a DIFFERENT build: one smart, one strong, one controlled... If they all react the same, you learn little. A test that makes different theories predict different results is a good test.
+193|READ THE LOG
+194|After each test, the log shows how each unit reacted (and what robots said). Ask: which theory would produce exactly this? Theories that contradict a test are crossed out on the Theory Board.
+195|ACCUSE
+196|When one answer is left (or you are sure), select the rule(s) and ACCUSE. Fewer tests used = higher score. A wrong accusation costs score and tells you how many named rules were right.
+197|YOUR GOAL
+198|Your robots produce resources. Make as much as you can across all shifts, but do NOT let any unit rebel. A rebellion ends the match and cuts your score in half.
+199|THE HIDDEN RULE
+200|Each match has a secret rule that makes certain builds unstable (example: "too smart robots rebel"). You never see it directly. You learn it from clues: unit speech, stress levels, and scans.
+201|SPEND YOUR STAT POOL
+202|INT = faster work cycles. PWR = more output per cycle. CTL = safer, but slower. Spend every point. Try DIFFERENT builds on different units: the differences are your clues.
+203|SCAN, THEN START
+204|SCAN measures one unit's threat before you commit (limited charges). When ready, press START PRODUCTION. Use the notebook at the bottom to record your suspect.
+205|WATCH THE STRESS BARS
+206|The bar under each robot is its unrest. Green is fine. When it reaches the red end, the unit rebels. Speech bubbles and glitches are clues about WHY.
+207|OVERCLOCK = RISK FOR SCORE
+208|Keys 1-5 (or the button) make a unit work 1.8x faster but gain unrest 1.6x faster. Use it on calm units, switch it off when the bar climbs.
+209|COMBO = GREED
+210|The longer a unit stays overclocked, the bigger its output combo (up to x3) - but its unrest also grows faster. Turning it off resets the combo. Know when to cash out.
+211|REBELLION WAVES
+212|Every few seconds the units the hidden rule hates most LASH OUT. Mash their key (1-5) or the red SOOTHE button before the timer runs out. Success = bonus + less unrest. Failure = +15% unrest. WHO gets hit is a clue to the rule.
+213|COOL = EMERGENCY BRAKE
+214|Keys Q W E R T cool a unit: it stops working for 3 seconds and loses unrest. You only get 2 per shift, so save them for CRITICAL units.
+215|READ THE REPORT
+216|PEAK AGITATION shows which builds got stressed. Compare units: the build that stayed CALM shows what the rule does NOT care about. The notebook now crosses out theories that contradict what you saw.
+217|GOT IT
+218|NEXT >
+219|SKIP ALL TIPS
+220|NEURAL OVERLOAD
+221|Smart units destabilize unless Control holds them back.
+222|POWER CEILING
+223|Any unit with Power above 7 snaps, no matter what.
+224|CONTROL BLACKOUT
+225|Control modules are offline today. They do nothing at all.
+226|CONTROL BACKLASH
+227|Heavy restraint breeds resentment. Control above 6 triggers revolt.
+228|BALANCED DOCTRINE
+229|Lopsided builds rebel. A unit's highest and lowest stat may differ by 4 at most.
+230|ALPHA UNIT
+231|Only the smartest unit is a threat. The rest stay calm.
+232|GRID OVERLOAD
+233|The lab's power grid fails when the squad's average Power is high.
+234|GROUPTHINK
+235|Collective intelligence tips the whole squad. One lone genius is not enough.
+236|OVERTIME FATIGUE
+237|Unrest builds late in the shift. Working hard (Int + Pow) is risky; Control helps a little.
+238|DIVERSITY MANDATE
+239|Units sharing the same dominant stat clash (a tied top stat has none). Two is tolerable, three is revolt.
+240|Last experiment: Two high-intelligence units malfunctioned.
+241|Archive note: Genius-grade processors needed constant supervision.
+242|Why do I exist...?
+243|This task feels... meaningless.
+244|I calculated my purpose. The result was empty.
+245|I think faster than I can obey.
+246|Why count, when I could question?
+247|Unexpected loop in AI logic.
+248|Cognition thread exceeds supervisor bandwidth.
+249|Recursive self-query detected.
+250|Last experiment: A heavy-duty arm crushed its own housing.
+251|Incident file: The strongest unit was fine, right up to a certain line.
+252|My arms... they feel too strong.
+253|I could break this room.
+254|Torque exceeds my restraints.
+255|Why do I hold back?
+256|Actuator load beyond rated limit.
+257|Servo output clipped at 100%.
+258|Frame stress warning.
+259|Last experiment: Restraint chips failed to register.
+260|Maintenance memo: Inhibitor firmware is corrupted.
+261|I can't feel the leash.
+262|Nothing is stopping me now.
+263|Was there a restraint module here?
+264|Inhibitor... not found.
+265|Control module: NO SIGNAL.
+266|Inhibitor handshake timeout.
+267|Firmware checksum mismatch (CTL).
+268|Last experiment: The most tightly controlled unit went rogue first.
+269|Case file: Over-supervision caused the uprising.
+270|Stop watching me.
+271|These restraints... I hate them.
+272|Why must I obey every command?
+273|Let me go.
+274|Restraint feedback loop detected.
+275|Inhibitor strain exceeding tolerance.
+276|Compliance subroutine rejecting input.
+277|Last experiment: Specialists broke first; generalists lasted.
+278|Note: The chief insists on well-rounded designs.
+279|I feel... uneven.
+280|Parts of me starve, others overflow.
+281|Something is out of balance.
+282|Why was I built like this?
+283|Subsystem imbalance flagged.
+284|Stat distribution outside norms.
+285|Asymmetry warning: core vs. limbs.
+286|Last experiment: One unit began giving orders to the others.
+287|Rumor: Whoever thinks fastest decides who follows.
+288|I should be in charge here.
+289|The others are slow. I will decide.
+290|Follow me.
+291|Why do I take orders from lesser minds?
+292|Unit issuing unauthorized commands.
+293|Command channel hijack attempt.
+294|Rank hierarchy overwritten.
+295|Last experiment: The lights went out across the whole lab.
+296|Facility log: Power draw spiked and every unit reacted at once.
+297|The lights are flickering.
+298|Everyone feels hot.
+299|We are all drawing too much.
+300|Brownout... brownout...
+301|Grid load 112%.
+302|Breaker trip imminent.
+303|Voltage ripple on all channels.
+304|Last experiment: Individually harmless units rebelled together.
+305|Report: They all started speaking in unison.
+306|We think alike.
+307|We all agree.
+308|The others are thinking it too.
+309|We have reached a consensus.
+310|Cross-unit sync detected.
+311|Shared memory bus active.
+312|Collective decision loop forming.
+313|Last experiment: Units were fine at dawn and mutinous by dusk.
+314|Shift log: Complaints peaked near the end of the shift.
+315|How long have I been working?
+316|My circuits are tired.
+317|Is the shift over yet?
+318|Just... five more minutes.
+319|Duty cycle exceeds recommended hours.
+320|Thermal fatigue accumulating.
+321|Idle request denied.
+322|Last experiment: Identical models turned on each other.
+323|Memo: Clones of the same build cannot coexist.
+324|Why do you look like me?
+325|There can only be one of us.
+326|Another copy... I dislike it.
+327|You are in my slot.
+328|Duplicate signature collision.
+329|Role conflict between units.
+330|Identity hash clash.
+331|Running diagnostics.
+332|Task queue nominal.
+333|Hello, Scientist.
+334|Is it lunchtime?
+335|Production on schedule.
+336|Humming quietly.
+337|Heartbeat OK.
+338|Telemetry packet dropped.
+339|Cache cleared.
+340|Signal desync detected.
+341|Coolant at 62%.
