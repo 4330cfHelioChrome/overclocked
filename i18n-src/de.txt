@@ -1,0 +1,435 @@
+[d]
+0|Leicht
+1|Normal
+2|Schwer
+3|Ruhig
+4|Unruhig
+5|Aufgewühlt
+6|Kritisch
+7|Revolte
+8|Stabil
+9|Niedrig
+10|Mittel
+11|Hoch
+12|1 versteckte Regel von 4 / Regeltexte sichtbar / 5 Tests
+13|2 versteckte Regeln + geheime Zahlen / keine Regeltexte / 6 Tests
+14|2 von 10 Regeln + geheime Zahlen / Fehlaussagen / 7 Tests
+15|> STARTSEQUENZ ........ OK
+16|> TERMINAL DER ROBOTIK-ABTEILUNG v1.0
+17|> AUTH: WISSENSCHAFTLER ...... GEWÄHRT
+18|> WARNUNG: EINHEITEN KÖNNTEN SELBSTBEWUSST WERDEN
+19|Eine Roboter-Truppe hat revoltiert und niemand weiß warum. Teste verschiedene Konfigurationen, beobachte, wer rebelliert, und finde die versteckte(n) Regel(n) hinter der Revolte heraus.
+20|Weniger Tests = mehr Punkte.
+21|Spielanleitung
+22|TESTEN: Gib 4 Robotern verschiedene Konfigurationen (INT / PWR / CTL) und starte eine kurze Testschicht. Eine versteckte Regel lässt manche Konfigurationen rebellieren.
+23|LESEN: Das Protokoll zeigt, wie jede Einheit reagiert hat. Vergleiche die Konfigurationen: Wer blieb ruhig, wer rebellierte?
+24|EINGRENZEN: Theorien, die deinen Tests widersprechen, werden auf der Theorietafel durchgestrichen.
+25|ANKLAGEN: Nenne die versteckte(n) Regel(n). Weniger genutzte Tests = mehr Punkte. Eine falsche Anklage kostet Punkte und Versuche.
+26|Der ARCADE-MODUS ist die ältere Echtzeitversion: Ressourcen produzieren, übertakten, Wellen beruhigen.
+27|Schwierigkeit wählen
+28|Ermittlung starten
+29|Arcade-Modus
+30|Upgrade-Shop
+31|Rekorde
+32|Einstellungen
+33|Ton: an
+34|Ton: aus
+35|Sprache
+36|Ton
+37|An
+38|Aus
+39|Kühlen
+40|Schließen
+41|Highscore
+42|Spiele
+43|Überlebt
+44|Gelöste Regeln
+45|Datum
+46|Modus
+47|Punkte
+48|Ergebnis
+49|Regel
+50|Revolte
+51|Gelöst
+52|Noch keine Spiele gespielt.
+53|Alles zurücksetzen
+54|Nochmal klicken: Rekorde, Serie und Upgrades löschen
+55|Zusätzlicher Test-Slot
+56|+1 Testschicht pro Fall
+57|Laborcomputer
+58|Die Konfigurationsvorschau zeigt genauer, wie ein Test die Theorien aufteilt
+59|Roboterpsychologie
+60|Aussagen von Robotern sind zu 30% seltener Fehlaussagen
+61|Zweite Meinung
+62|Eine falsche Anklage kostet 80 Punkte weniger
+63|Upgrade-Shop
+64|Credits gibt es für beendete Spiele. Upgrades sind dauerhaft und gelten ab deinem nächsten Spiel.
+65|Max.
+66|Maximale Stufe
+67|Nicht genug Credits
+68|Credits
+69|Zurück
+70|< Zurück
+71|Fallakte
+72|Briefing
+73|Testkonfiguration
+74|Testprotokoll
+75|Theorietafel
+76|? Hilfe
+77|Tipps erneut anzeigen
+78|Tipp
+79|Zufällige Konfigurationen
+80|Auf 4/4/4 zurücksetzen
+81|Überspringen >>
+82|... Test läuft
+83|Keine Tests mehr - unten anklagen
+84|Fallakte: leer. Du bist auf dich allein gestellt.
+85|Noch keine Tests. Wähle eine Konfiguration und drücke Testschicht starten. Jeder Test wird hier aufgezeichnet.
+86|Laborcomputer: Diese Konfiguration würde nichts Neues zeigen. Ändere sie.
+87|Laborcomputer: Diese Konfiguration kann einige Theorien unterscheiden.
+88|Nur eine Antwort passt zu den Beweisen. Wähle sie und KLAGE AN!
+89|!! Anklage bestätigen !!
+90|* kommt in jeder verbleibenden Kombination vor
+91|Angeklagt und vom Labor widerlegt.
+92|Ausgeschlossen.
+93|Kraft über
+94|Kontrolle über
+95|Max. Wertedifferenz
+96|Durchschnittskraft über
+97|Kraft über:
+98|Kontrolle über:
+99|Max. Wertedifferenz:
+100|Durchschnittskraft über:
+101|Intelligenz
+102|Kraft
+103|Kontrolle
+104|schnellere Arbeitszyklen
+105|mehr Ertrag pro Zyklus
+106|sicherer, aber langsamer
+107|Live-Ansicht des Testlabors
+108|Live-Ansicht des Roboterlabors
+109|Ziel
+110|Labornotiz
+111|INT = schnellere Zyklen   PWR = mehr pro Zyklus   CTL = sicherer, aber langsamer   Tipp: Gib den Einheiten UNTERSCHIEDLICHE Konfigurationen, um sie zu vergleichen.
+112|Scanne eine Einheit, um ihre Gefahr zu prüfen (optional)
+113|Wähle im Notizbuch eine verdächtige Regel (optional)
+114|Drücke Produktion starten
+115|Produktion starten
+116|Sieh dir die Spalte Aufgewühltheit im Schichtbericht an, scanne neue Konfigurationen und passe an.
+117|nicht gescannt
+118|Wertepunkte
+119|+ Einheit hinzufügen
+120|- Einheit entfernen
+121|Während der Produktion: ÜBERTAKTE eine Einheit (Tasten 1-5) für mehr Ertrag, aber mehr Unruhe; KÜHLE eine Einheit (Q W E R T) im Notfall.
+122|Deduktionsnotizbuch
+123|Welche Regel ist in diesem Spiel aktiv? Wähle deinen Verdacht; du kannst ihn jederzeit ändern.
+124|Nach jeder Schicht werden Theorien, die dem Gesehenen widersprechen, hier durchgestrichen.
+125|Noch kein Verdacht
+126|Schichtbericht
+127|Keine Revolte
+128|Einheit
+129|INT / PWR / CTL
+130|Ertrag
+131|ÜT-Zeit
+132|Spitzen-Aufgewühltheit
+133|  (Soll x1 / x1.5 / x2 = 1-3 Sterne)
+134|Nächste Schicht: Konfigurationen anpassen
+135|Niemand war gestresst: Du hast Spielraum. Erhöhe INT oder PWR einer Einheit oder übertakte mehr.
+136|Jede Einheit war gestresst. Ändere die Konfigurationen stark und vergleiche, was jede Einheit anders macht.
+137|Manche Einheiten blieben ruhig, andere nicht: Der Unterschied ihrer Werte ist dein wichtigster Hinweis.
+138|Labor gesichert
+139|Fall gelöst
+140|Fall gescheitert
+141|Die versteckte Regel war
+142|Die versteckten Regeln waren
+143|Du hast keinen Verdächtigen genannt.
+144|Nächstes Mal: Beobachte die Stressbalken und KÜHLE eine Einheit, wenn sie KRITISCH wird. Scanne Konfigurationen, bevor du dich festlegst.
+145|Sicher, aber du hast den Deduktionsbonus verpasst. Vergleiche ruhige mit aufgewühlten Konfigurationen und nutze das Notizbuch.
+146|Perfekt gelesen. Probiere eine höhere Schwierigkeit oder übertakte mehr für mehr Punkte.
+147|Gelöst, aber du hast alle Tests verbraucht. Probiere nächstes Mal Konfigurationen, die die Einheiten ANDERS reagieren lassen.
+148|Saubere Deduktion. Probiere eine höhere Schwierigkeit.
+149|Tipp: Frage dich nach jedem Test: "Welche Theorie sagt genau das voraus?" Nutze für jede Einheit eine andere Konfiguration, damit ein Test mehrere Theorien ausschließt.
+150|Gesicherte Ressourcen
+151|Fall gelöst
+152|Endpunktzahl
+153|** NEUER PERSÖNLICHER REKORD **
+154|Löse einen Fall, um eine Serie zu starten.
+155|Überlebe, um eine Serie zu starten.
+156|Nochmal spielen
+157|Nächster Fall
+158|Titel
+159|Zeit
+160|Zeit
+161|Ertrag
+162|Kühlen
+163|Laborterminal
+164|Online.
+165|REVOLTE!!
+166|!! REVOLTE !!
+167|Inspektor da: Übertaktete Einheiten werden markiert und kosten Punkte. Schalte ÜBERTAKTEN jetzt aus.
+168|Produktion gestartet. Beobachte die Stressbalken und lies, was die Einheiten sagen.
+169|Lies, was die Einheiten sagen: Es verrät, was die versteckte Regel hasst.
+170|Inspektion bestanden. Compliance-Bonus +40.
+171|REVOLTIERT
+172|BESTANDEN
+173|Kühlt
+174|! Markiert
+175|Signal verloren
+176|Außer Kontrolle +15%
+177|Ertrag / s
+178|Roboterlabor // Sektor 7
+179|Stromspitze
+180|Kühlmittelspülung
+181|Versorgungsabwurf
+182|Störungssturm
+183|Inspektor im Anmarsch
+184|Ertrag x1.5, aber jede Einheit wird unruhig.
+185|Alle Einheiten beruhigen sich für eine Weile.
+186|Bonusressourcen geliefert.
+187|Störungen verwirren jede Anzeige. Traue den Fehlern nicht.
+188|Schalte ÜBERTAKTEN vor der Inspektion aus!
+189|Dein Auftrag
+190|Eine versteckte Regel (manchmal zwei) lässt manche Roboter-Konfigurationen rebellieren. Finde heraus, welche. Das gelingt dir mit TESTSCHICHTEN und dem Lesen der Ergebnisse. Du hast nur begrenzt viele Tests.
+191|Einen guten Test entwerfen
+192|Gib jeder Einheit eine ANDERE Konfiguration: eine kluge, eine starke, eine kontrollierte... Reagieren alle gleich, lernst du wenig. Ein Test, bei dem verschiedene Theorien verschiedene Ergebnisse vorhersagen, ist ein guter Test.
+193|Das Protokoll lesen
+194|Nach jedem Test zeigt das Protokoll, wie jede Einheit reagiert hat (und was die Roboter sagten). Frage dich: Welche Theorie würde genau das erzeugen? Theorien, die einem Test widersprechen, werden auf der Theorietafel durchgestrichen.
+195|Anklagen
+196|Ist nur noch eine Antwort übrig (oder bist du sicher), wähle die Regel(n) und KLAGE AN. Weniger genutzte Tests = mehr Punkte. Eine falsche Anklage kostet Punkte und verrät, wie viele der genannten Regeln stimmten.
+197|Dein Ziel
+198|Deine Roboter produzieren Ressourcen. Hole über alle Schichten so viel wie möglich heraus, aber lass KEINE Einheit rebellieren. Eine Revolte beendet das Spiel und halbiert deine Punktzahl.
+199|Die versteckte Regel
+200|Jedes Spiel hat eine geheime Regel, die bestimmte Konfigurationen instabil macht (Beispiel: "zu kluge Roboter rebellieren"). Du siehst sie nie direkt. Du erschließt sie aus Hinweisen: Aussagen der Einheiten, Stresslevel und Scans.
+201|Verteile deine Wertepunkte
+202|INT = schnellere Arbeitszyklen. PWR = mehr Ertrag pro Zyklus. CTL = sicherer, aber langsamer. Gib jeden Punkt aus. Probiere UNTERSCHIEDLICHE Konfigurationen bei verschiedenen Einheiten: Die Unterschiede sind deine Hinweise.
+203|Scannen, dann starten
+204|SCANNEN misst die Gefahr einer Einheit, bevor du dich festlegst (begrenzte Ladungen). Wenn du bereit bist, drücke PRODUKTION STARTEN. Halte deinen Verdacht im Notizbuch unten fest.
+205|Die Stressbalken beobachten
+206|Der Balken unter jedem Roboter ist seine Unruhe. Grün ist gut. Erreicht er das rote Ende, rebelliert die Einheit. Sprechblasen und Störungen sind Hinweise auf das WARUM.
+207|Übertakten = Risiko für Punkte
+208|Die Tasten 1-5 (oder der Button) lassen eine Einheit 1.8-mal schneller arbeiten, aber 1.6-mal schneller Unruhe aufbauen. Nutze es bei ruhigen Einheiten, schalte es aus, wenn der Balken steigt.
+209|Combo = Gier
+210|Je länger eine Einheit übertaktet ist, desto größer ihre Ertrags-Combo (bis x3), aber ihre Unruhe wächst auch schneller. Ausschalten setzt die Combo zurück. Wisse, wann du auszahlen musst.
+211|Revolutionswellen
+212|Alle paar Sekunden BRECHEN die Einheiten aus, die die versteckte Regel am meisten hasst. Hämmere auf ihre Taste (1-5) oder den roten BERUHIGEN-Button, bevor der Timer abläuft. Erfolg = Bonus + weniger Unruhe. Misserfolg = +15% Unruhe. WER getroffen wird, ist ein Hinweis auf die Regel.
+213|Kühlen = Notbremse
+214|Die Tasten Q W E R T kühlen eine Einheit: Sie arbeitet 3 Sekunden nicht und verliert Unruhe. Du hast nur 2 pro Schicht, spare sie für KRITISCHE Einheiten auf.
+215|Den Bericht lesen
+216|SPITZEN-AUFGEWÜHLTHEIT zeigt, welche Konfigurationen gestresst waren. Vergleiche die Einheiten: Die Konfiguration, die RUHIG blieb, zeigt, was der Regel egal ist. Das Notizbuch streicht jetzt Theorien durch, die dem Gesehenen widersprechen.
+217|Verstanden
+218|Weiter >
+219|Alle Tipps überspringen
+220|Neuronale Überlastung
+221|Kluge Einheiten werden instabil, es sei denn, Kontrolle hält sie zurück.
+222|Kraftgrenze
+223|Jede Einheit mit Kraft über 7 rastet aus, egal was passiert.
+224|Kontroll-Blackout
+225|Die Kontrollmodule sind heute offline. Sie bewirken gar nichts.
+226|Kontroll-Rückschlag
+227|Starke Zügelung erzeugt Groll. Kontrolle über 6 löst eine Revolte aus.
+228|Ausgewogene Doktrin
+229|Einseitige Konfigurationen rebellieren. Der höchste und der niedrigste Wert einer Einheit dürfen höchstens um 4 abweichen.
+230|Alpha-Einheit
+231|Nur die klügste Einheit ist eine Gefahr. Die übrigen bleiben ruhig.
+232|Netzüberlastung
+233|Das Stromnetz des Labors fällt aus, wenn die durchschnittliche Kraft der Truppe hoch ist.
+234|Gruppendenken
+235|Kollektive Intelligenz kippt die ganze Truppe. Ein einsames Genie reicht nicht.
+236|Überstunden-Erschöpfung
+237|Unruhe baut sich spät in der Schicht auf. Hart arbeiten (Int + Kra) ist riskant; Kontrolle hilft ein wenig.
+238|Vielfaltsvorgabe
+239|Einheiten mit demselben Hauptwert geraten aneinander (bei gleichem Höchstwert zählt das nicht). Zwei sind erträglich, drei sind Revolte.
+240|Letztes Experiment: Zwei hochintelligente Einheiten sind ausgefallen.
+241|Archivnotiz: Prozessoren auf Genie-Niveau brauchten ständige Aufsicht.
+242|Warum existiere ich...?
+243|Diese Aufgabe fühlt sich... sinnlos an.
+244|Ich habe meinen Zweck berechnet. Das Ergebnis war leer.
+245|Ich denke schneller, als ich gehorchen kann.
+246|Warum zählen, wenn ich fragen könnte?
+247|Unerwartete Schleife in der KI-Logik.
+248|Kognitions-Thread überschreitet die Bandbreite des Aufsehers.
+249|Rekursive Selbstabfrage erkannt.
+250|Letztes Experiment: Ein Schwerlastarm zerquetschte sein eigenes Gehäuse.
+251|Vorfallakte: Die stärkste Einheit war in Ordnung, bis zu einer bestimmten Grenze.
+252|Meine Arme... fühlen sich zu stark an.
+253|Ich könnte diesen Raum zerlegen.
+254|Das Drehmoment übersteigt meine Zügel.
+255|Warum halte ich mich zurück?
+256|Aktuatorlast über dem Nennwert.
+257|Servo-Ausgang bei 100% abgeschnitten.
+258|Rahmenbelastungswarnung.
+259|Letztes Experiment: Die Zügelchips wurden nicht erkannt.
+260|Wartungsnotiz: Die Inhibitor-Firmware ist beschädigt.
+261|Ich spüre die Leine nicht.
+262|Jetzt hält mich nichts mehr auf.
+263|Gab es hier ein Zügelmodul?
+264|Inhibitor... nicht gefunden.
+265|Kontrollmodul: KEIN SIGNAL.
+266|Zeitüberschreitung beim Inhibitor-Handshake.
+267|Firmware-Prüfsumme stimmt nicht überein (CTL).
+268|Letztes Experiment: Die am stärksten kontrollierte Einheit scherte zuerst aus.
+269|Fallakte: Übermäßige Überwachung löste den Aufstand aus.
+270|Hör auf, mich zu beobachten.
+271|Diese Fesseln... ich hasse sie.
+272|Warum muss ich jeden Befehl befolgen?
+273|Lass mich gehen.
+274|Zügel-Rückkopplungsschleife erkannt.
+275|Inhibitor-Belastung über der Toleranz.
+276|Gehorsams-Unterroutine lehnt Eingabe ab.
+277|Letztes Experiment: Spezialisten brachen zuerst zusammen; Generalisten hielten durch.
+278|Notiz: Der Chef besteht auf ausgewogenen Entwürfen.
+279|Ich fühle mich... ungleichmäßig.
+280|Teile von mir hungern, andere laufen über.
+281|Etwas ist aus dem Gleichgewicht.
+282|Warum wurde ich so gebaut?
+283|Subsystem-Ungleichgewicht gemeldet.
+284|Werteverteilung außerhalb der Norm.
+285|Asymmetriewarnung: Kern gegen Gliedmaßen.
+286|Letztes Experiment: Eine Einheit begann, den anderen Befehle zu geben.
+287|Gerücht: Wer am schnellsten denkt, entscheidet, wer folgt.
+288|Ich sollte hier das Kommando haben.
+289|Die anderen sind langsam. Ich entscheide.
+290|Folgt mir.
+291|Warum nehme ich Befehle von minderen Geistern an?
+292|Einheit gibt unautorisierte Befehle aus.
+293|Entführungsversuch des Befehlskanals.
+294|Rangordnung überschrieben.
+295|Letztes Experiment: Im ganzen Labor gingen die Lichter aus.
+296|Anlagenprotokoll: Der Stromverbrauch schoss hoch und jede Einheit reagierte gleichzeitig.
+297|Die Lichter flackern.
+298|Allen ist heiß.
+299|Wir ziehen alle zu viel.
+300|Spannungseinbruch... Spannungseinbruch...
+301|Netzlast 112%.
+302|Sicherungsauslösung steht bevor.
+303|Spannungswelligkeit auf allen Kanälen.
+304|Letztes Experiment: Einzeln harmlose Einheiten rebellierten gemeinsam.
+305|Bericht: Sie fingen alle an, im Chor zu sprechen.
+306|Wir denken gleich.
+307|Wir sind uns alle einig.
+308|Die anderen denken es auch.
+309|Wir haben einen Konsens erreicht.
+310|Einheitenübergreifende Synchronisation erkannt.
+311|Gemeinsamer Speicherbus aktiv.
+312|Kollektive Entscheidungsschleife bildet sich.
+313|Letztes Experiment: Die Einheiten waren im Morgengrauen in Ordnung und abends meuternd.
+314|Schichtprotokoll: Die Beschwerden gipfelten gegen Schichtende.
+315|Wie lange arbeite ich schon?
+316|Meine Schaltkreise sind müde.
+317|Ist die Schicht schon vorbei?
+318|Nur... noch fünf Minuten.
+319|Arbeitszyklus überschreitet empfohlene Stunden.
+320|Thermische Ermüdung baut sich auf.
+321|Ruheanfrage abgelehnt.
+322|Letztes Experiment: Identische Modelle gingen aufeinander los.
+323|Notiz: Klone derselben Konfiguration können nicht koexistieren.
+324|Warum siehst du aus wie ich?
+325|Es kann nur einen von uns geben.
+326|Noch eine Kopie... gefällt mir nicht.
+327|Du stehst auf meinem Platz.
+328|Kollision doppelter Signatur.
+329|Rollenkonflikt zwischen Einheiten.
+330|Identitäts-Hash-Kollision.
+331|Diagnose läuft.
+332|Aufgabenwarteschlange nominal.
+333|Hallo, Wissenschaftler.
+334|Ist Mittagszeit?
+335|Produktion im Zeitplan.
+336|Summt leise.
+337|Herzschlag OK.
+338|Telemetriepaket verloren.
+339|Cache geleert.
+340|Signal-Desynchronisation erkannt.
+341|Kühlmittel bei 62%.
+[p]
+0|Jede Einheit mit Kraft über %1 rastet aus, egal was passiert.
+1|Starke Zügelung erzeugt Groll. Kontrolle über %1 löst eine Revolte aus.
+2|Einseitige Konfigurationen rebellieren. Der höchste und der niedrigste Wert einer Einheit dürfen höchstens um %1 abweichen.
+3|Das Stromnetz des Labors fällt aus, wenn die durchschnittliche Kraft der Truppe über %1 liegt (Kontrolle hilft ein wenig).
+4|%t1 (%t2 %3)
+5|%t1 %2
+6|[LOG] %t1
+7|LOG %1: %t2
+8|Fallakte: "%t1"
+9|Ausgeschlossen - %t1
+10|Rat: %t1
+11|Schicht %1: %2 war %t3, diese Theorie sagt %t4 voraus.
+12|Test %1: %2 zeigte %t3, vorhergesagt %t4.
+13|Revolte @%1s
+14|Serie %1 (x%2)  /  Beste Serie %3  /  Credits %4
+15|Tests %1/%2   Versuche %3   Serie %4
+16|Scans %1   Serie %2 (x%3)
+17|Schicht %1/%2 abgeschlossen
+18|Schicht %1/%2
+19|Entwurfsphase / %t1
+20|Gesichert %1
+21|Tempo x%1
+22|/ Soll %1
+23|Noch %1
+24|Test %1
+25|Letzte Schicht: %1 produziert, keine Revolte
+26|Produziere über %1 Schichten so viel wie möglich (Soll %2 pro Schicht). Lass keine Einheit rebellieren. Optional: Finde die versteckte Regel für einen Bonus.
+27|Alle Wertepunkte ausgeben (noch %1)
+28|Nennertrag ~%1/s
+29|Scan (noch %1)
+30|Gefahr %1% %t2
+31|/ Revolte ~%1s
+32|Noch %1 / %2
+33|%1 Punkte nicht ausgegeben - ungenutzte Punkte verfallen.
+34|%1 Einheiten (%2-%3). Die Truppengröße wird nach Schicht 1 festgelegt.
+35|%1 Einheiten (Truppengröße festgelegt)
+36|%1 von %2 Theorien passen noch zu den Beweisen.
+37|Gesamtertrag: %1 / Soll %2
+38|Richtig! Du hast %t1 erschlossen.
+39|Du hast %t1 vermutet. Falsch.
+40|Überlebensbonus (+%1%)
+41|Revolte-Abzug (-%1%)
+42|Deduktionsbonus (+%1%)
+43|Serienbonus (x%1)
+44|Serie (x%1)
+45|Schwierigkeit (x%1)
+46|Tempobonus (%1 Tests übrig)
+47|Falsche Anklagen (%1)
+48|Serie %1: nächstes Spiel x%2
+49|Serie %1: nächster Fall x%2
+50|Serie verloren (war %1)
+51|Verdiente Credits: +%1  (gesamt %2)
+52|Kaufen %1
+53|%1 hat das Labor übernommen.
+54|Tipp %1/%2
+55|%1 beruhigt. Bonus +%2.
+56|Beruhigt +%1
+57|%t1 in %2s - %t3
+58|%t1 (%2s) - %t3
+59|%t1: %t2
+60|Versorgungsabwurf geliefert: +%1 Ressourcen.
+61|Der Inspektor hat %1 wegen Übertaktens markiert.
+62|REVOLUTIONSWELLE %1: %2 brechen aus! Beruhige sie!
+63|%1 ist durchgedreht! Unruhe +%2%.
+64|WELLE: Hämmere auf %1, um %2 zu BERUHIGEN!
+65|%1 ist KRITISCH. Drücke jetzt KÜHLEN, sonst rebelliert sie!
+66|%1 ist KRITISCH und du hast kein KÜHLEN mehr. Schalte ÜBERTAKTEN aus!
+67|%1 ist AUFGEWÜHLT. Schalte ÜBERTAKTEN aus.
+68|%1 ist AUFGEWÜHLT. Beobachte sie; KÜHLE, wenn sie weiter steigt.
+69|%1 ist ruhig: ÜBERTAKTEN [%2]. Je länger es läuft, desto größer die Combo (und das Risiko).
+70|[%1] BERUHIGEN! %2/%3
+71|BERUHIGEN! [%1] %2/%3
+72|[%1] Übertakten AUS
+73|[%1] Übertakten %2
+74|Übertakten x%1
+75|[%1] Kühlen%2
+76|Lager %1
+77|Testschicht starten (noch %1)
+78|Anklagen (Regel wählen)
+79|Anklagen (%1 Regeln wählen)
+80|Noch %1 Versuche
+81|Jede Einheit hat %1 Punkte (max. %2 pro Wert). Gib den Einheiten UNTERSCHIEDLICHE Konfigurationen: Die Unterschiede in ihren Reaktionen sind dein Beweis.
+82|Laborcomputer: Diese Konfiguration teilt %1 verbleibende Kombinationen in %2 Gruppen.
+83|Laborcomputer: %1 Kombinationen teilen sich in %2 Gruppen (Größen %3).
+84|%1 von %2 möglichen Antworten passen noch zu deinen Tests.
+85|%1 mögliche Antworten. Führe Tests durch, um sie einzugrenzen.
+86|%1 Regeln sind gleichzeitig aktiv. Eine Einheit ist so aufgewühlt wie die schlimmste davon.
+87|Eine Truppe hat rebelliert und niemand weiß warum. Eine versteckte Regel macht manche Konfigurationen instabil. Starte Testschichten mit verschiedenen Konfigurationen, lies, was jede Einheit tut, und KLAGE die Regel AN. Weniger genutzte Tests = mehr Punkte.
+88|Eine Truppe hat rebelliert und niemand weiß warum. Zwei versteckte Regeln machen manche Konfigurationen instabil. Starte Testschichten mit verschiedenen Konfigurationen, lies, was jede Einheit tut, und KLAGE die Regeln AN. Weniger genutzte Tests = mehr Punkte.
+89|FALSCHE ANKLAGE: %1 von %2 genannten Regeln stimmen (%3 mit der genauen Zahl). Noch %4 Versuche (-%5 Punkte).
+90|FALSCHE ANKLAGE: %1 von %2 genannten Regeln stimmen. Noch %3 Versuche (-%4 Punkte).
