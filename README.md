@@ -45,6 +45,8 @@ npm run check   # balance check: tests builds against every rule in Node
 - **Random event** (one per shift): power surge, coolant flush, supply drop, glitch storm, inspector. `EVENTS` in `sim.js`.
 - **Scanner** (design phase): measures one unit's threat for the hidden rule. Limited charges per match.
 - **Streak**: each survived match in a row adds +10% score (max +100%). A rebellion resets it.
+- **Daily case** (`src/game/daily.js`, `src/ui/daily.js`): one case per local calendar day, same hidden rule for everyone (seeded by date, no upgrades). One attempt, daily streak, copy-paste share text, +50 credits for a solve.
+- **Achievements** (`src/game/achievements.js`): 12 unlocks checked after every case/arcade match; popup toast + list in RECORDS.
 - **Shop**: credits from every match buy permanent upgrades (saved in localStorage).
 
 ## Testing a specific event
