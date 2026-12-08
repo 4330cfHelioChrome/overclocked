@@ -9,6 +9,8 @@ Build units, run test shifts, watch who revolts, and **deduce the hidden rule** 
 - **Arcade mode.** The real-time version: farm output over three shifts, OVERCLOCK units for speed (and unrest), COOL them down, mash a unit's key to soothe a rebellion wave. A random event hits every shift.
 - **Difficulty.** Easy: 1 rule, rule texts shown. Normal: 2 hidden rules and secret numbers. Hard: 2 of all 10 rules, secret numbers, decoy statements, 7 tests.
 - **Progress.** Streak bonus, credits, permanent upgrade shop and records are saved in your browser.
+- **Daily case.** A new case every day, the same for everyone. One attempt, a daily streak, and a result you can copy and share.
+- **12 achievements** to unlock across both modes.
 
 ## Controls
 
