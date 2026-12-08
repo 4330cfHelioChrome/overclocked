@@ -2,7 +2,9 @@
 import { CONFIG } from '../game/config.js';
 import { h } from '../util/dom.js';
 import { Match } from '../game/match.js';
-import { loadProfile, recordMatchOutcome, saveResult } from '../storage.js';
+import { awardAchievements, loadProfile, loadRecords, recordMatchOutcome, saveResult } from '../storage.js';
+import { ACHIEVEMENTS } from '../game/achievements.js';
+import { showAchievements } from './toast.js';
 import { sfx } from '../audio.js';
 
 export function mountResult(root, app) {
@@ -16,6 +18,13 @@ export function mountResult(root, app) {
     rule: m.rule.id,
   });
   const { profile, earned } = recordMatchOutcome({ final: res.final, survived: res.survived });
+  showAchievements(
+    root,
+    awardAchievements(
+      { mode: 'arcade', solved: res.solved, survived: res.survived, used: 0, wrong: 0, diff: m.diff.id, streak: profile.streak, daily: false, dailyStreak: 0, totalSolved: loadRecords().solved, final: res.final },
+      ACHIEVEMENTS,
+    ),
+  );
   (res.survived ? sfx.win : sfx.lose)();
 
   const row = (label, value, cls = '') =>
