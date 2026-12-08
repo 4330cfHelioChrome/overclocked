@@ -5,7 +5,8 @@ import { Case } from '../game/case.js';
 import { sfx } from '../audio.js';
 import { showSettings } from './settings.js';
 import { showRecords } from './records.js';
-import { loadProfile } from '../storage.js';
+import { loadProfile, loadDaily } from '../storage.js';
+import { dailyDone, showDailyDone, startDailyCase } from './daily.js';
 import { streakMultiplier } from '../game/upgrades.js';
 import { resetTips } from './coach.js';
 
@@ -70,6 +71,7 @@ export function mountTitle(root, app) {
       { class: 'profile' },
       `STREAK ${profile.streak} (x${streakMultiplier(profile.streak).toFixed(1)})  /  BEST STREAK ${profile.bestStreak}  /  CREDITS ${profile.credits}`,
     ),
+    h('p', { class: 'profile statline' }, h('span', {}, 'DAILY STREAK'), `${loadDaily().streak}`, h('span', {}, '/'), h('span', {}, 'BEST'), `${loadDaily().best}`),
     howTo,
     h('div', { class: 'label' }, 'SELECT DIFFICULTY'),
     diffRow,
@@ -87,6 +89,22 @@ export function mountTitle(root, app) {
           },
         },
         '> START INVESTIGATION',
+      ),
+      h(
+        'button',
+        {
+          class: 'btn daily',
+          onclick: () => {
+            if (dailyDone()) {
+              sfx.click();
+              showDailyDone(root);
+            } else {
+              sfx.start();
+              startDailyCase(app);
+            }
+          },
+        },
+        dailyDone() ? 'DAILY CASE: DONE' : '* DAILY CASE',
       ),
       h(
         'button',
