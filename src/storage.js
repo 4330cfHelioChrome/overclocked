@@ -80,3 +80,63 @@ export function buyUpgrade(id) {
 export function resetProfile() {
   store.remove(PROFILE_KEY);
 }
+
+// ---------- daily case and achievements ----------
+const DAILY_KEY = 'overclocked.daily.v1';
+const ACH_KEY = 'overclocked.ach.v1';
+
+export function loadDaily() {
+  try {
+    return { streak: 0, best: 0, last: null, days: {}, ...JSON.parse(store.get(DAILY_KEY) || '{}') };
+  } catch {
+    return { streak: 0, best: 0, last: null, days: {} };
+  }
+}
+
+/** Marks today's case as started (leaving it counts as a failed attempt). */
+export function startDaily(id) {
+  const d = loadDaily();
+  if (!d.days[id]) d.days[id] = { solved: false, used: 0, final: 0, done: false };
+  store.set(DAILY_KEY, JSON.stringify(d));
+}
+
+/** Stores the final result of today's case and updates the daily streak. */
+export function finishDaily(id, prevId, { solved, used, final }) {
+  const d = loadDaily();
+  d.days[id] = { solved, used, final, done: true };
+  const keep = Object.keys(d.days).sort().slice(-30);
+  d.days = Object.fromEntries(keep.map((k) => [k, d.days[k]]));
+  if (solved) {
+    d.streak = d.last === prevId ? d.streak + 1 : 1;
+    d.last = id;
+    d.best = Math.max(d.best, d.streak);
+  } else {
+    d.streak = 0;
+  }
+  store.set(DAILY_KEY, JSON.stringify(d));
+  return d;
+}
+
+export function loadAchievements() {
+  try {
+    return JSON.parse(store.get(ACH_KEY) || '{}');
+  } catch {
+    return {};
+  }
+}
+
+/** Checks every achievement against the finished game; returns the ones unlocked just now. */
+export function awardAchievements(stats, list) {
+  const have = loadAchievements();
+  const fresh = list.filter((a) => !have[a.id] && a.test(stats));
+  fresh.forEach((a) => {
+    have[a.id] = Date.now();
+  });
+  if (fresh.length) store.set(ACH_KEY, JSON.stringify(have));
+  return fresh;
+}
+
+export function resetDailyAndAchievements() {
+  store.remove(DAILY_KEY);
+  store.remove(ACH_KEY);
+}
