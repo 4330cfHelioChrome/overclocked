@@ -341,6 +341,41 @@
 339|Cache vidé.
 340|Désynchronisation du signal détectée.
 341|Liquide de refroidissement à 62 %.
+342|Affaire du jour
+343|Affaire du jour : faite
+344|* Affaire du jour
+345|Série quotidienne
+346|Meilleure
+347|Copier le résultat
+348|Copié !
+349|Revenez demain pour une nouvelle affaire.
+350|> Affaire du jour
+351|> Succès
+352|Succès débloqué
+353|Première affaire
+354|Résolvez votre première affaire.
+355|Esprit vif
+356|Résolvez une affaire en 2 tests ou moins.
+357|Sans faute
+358|Résolvez une affaire sans fausse accusation.
+359|Dur à cuire
+360|Résolvez une affaire DIFFICILE.
+361|En forme
+362|Atteignez une série de 3 victoires.
+363|Inarrêtable
+364|Atteignez une série de 7 victoires.
+365|Habitude quotidienne
+366|Résolvez une affaire du jour.
+367|Trois jours de suite
+368|Résolvez l'affaire du jour 3 jours de suite.
+369|Vétéran
+370|Résolvez 25 affaires.
+371|Survivant
+372|Survivez à une partie arcade.
+373|Lecture parfaite
+374|Nommez la règle cachée en mode arcade et survivez.
+375|Gros score
+376|Marquez 2500 points ou plus en une partie.
 [p]
 0|Toute unité avec une Puissance supérieure à %1 craque, quoi qu'il arrive.
 1|Une forte retenue engendre du ressentiment. Un Contrôle supérieur à %1 déclenche la révolte.
