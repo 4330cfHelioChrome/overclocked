@@ -330,3 +330,11 @@ button, .chip, .suspect, .diff, input[type='range'] { touch-action: manipulation
   #app.screen-production .topbar .btn.small { padding: 3px 8px; min-height: 32px; font-size: 13px; }
   #app.screen-production .advice, #app.screen-production .event-banner { font-size: 14px; padding: 4px 8px; }
 }
+/* daily case, achievements */
+.btn.daily { border-color: var(--amber); color: var(--amber); }
+.ach-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.toast { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60; display: flex; flex-direction: column; gap: 2px; width: min(92vw, 380px); padding: 10px 14px; border: 1px solid var(--amber); background: var(--panel); color: var(--amber); text-align: center; animation: toast-in 0.3s ease-out; box-shadow: 0 0 18px rgba(255, 190, 80, 0.35); }
+.toast strong { font-size: 18px; }
+@keyframes toast-in { from { opacity: 0; transform: translate(-50%, 16px); } }
+.statline { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.ach-list li { display: flex; flex-wrap: wrap; gap: 0 8px; } .ach-desc { opacity: 0.8; }
