@@ -340,3 +340,38 @@
 339|Cache cleared.
 340|Signal desync detected.
 341|Coolant at 62%.
+342|DAILY CASE
+343|DAILY CASE: DONE
+344|* DAILY CASE
+345|DAILY STREAK
+346|BEST
+347|COPY RESULT
+348|COPIED!
+349|Come back tomorrow for a new case.
+350|> DAILY CASE
+351|> ACHIEVEMENTS
+352|ACHIEVEMENT UNLOCKED
+353|FIRST CASE
+354|Solve your first case.
+355|SHARP MIND
+356|Solve a case using 2 tests or fewer.
+357|NO MISTAKES
+358|Solve a case without a wrong accusation.
+359|HARD BOILED
+360|Solve a HARD case.
+361|ON A ROLL
+362|Reach a win streak of 3.
+363|UNSTOPPABLE
+364|Reach a win streak of 7.
+365|DAILY HABIT
+366|Solve a daily case.
+367|THREE DAYS RUNNING
+368|Solve the daily case 3 days in a row.
+369|VETERAN
+370|Solve 25 cases.
+371|SURVIVOR
+372|Survive an ARCADE match.
+373|PERFECT READ
+374|Name the hidden rule in ARCADE MODE and survive.
+375|HIGH SCORER
+376|Score 2500 or more in one match.
