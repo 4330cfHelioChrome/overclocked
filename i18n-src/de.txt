@@ -341,6 +341,41 @@
 339|Cache geleert.
 340|Signal-Desynchronisation erkannt.
 341|Kühlmittel bei 62%.
+342|Tagesfall
+343|Tagesfall: erledigt
+344|* Tagesfall
+345|Tagesserie
+346|Beste
+347|Ergebnis kopieren
+348|Kopiert!
+349|Komm morgen für einen neuen Fall wieder.
+350|> Tagesfall
+351|> Erfolge
+352|Erfolg freigeschaltet
+353|Erster Fall
+354|Löse deinen ersten Fall.
+355|Scharfer Verstand
+356|Löse einen Fall mit höchstens 2 Tests.
+357|Keine Fehler
+358|Löse einen Fall ohne falsche Anschuldigung.
+359|Hartgesotten
+360|Löse einen SCHWEREN Fall.
+361|Auf Kurs
+362|Erreiche eine Siegesserie von 3.
+363|Unaufhaltsam
+364|Erreiche eine Siegesserie von 7.
+365|Tagesgewohnheit
+366|Löse einen Tagesfall.
+367|Drei Tage in Folge
+368|Löse den Tagesfall an 3 Tagen hintereinander.
+369|Veteran
+370|Löse 25 Fälle.
+371|Überlebender
+372|Überlebe eine Arcade-Runde.
+373|Perfekte Deutung
+374|Nenne im Arcade-Modus die versteckte Regel und überlebe.
+375|Highscorer
+376|Erreiche in einer Runde 2500 Punkte oder mehr.
 [p]
 0|Jede Einheit mit Kraft über %1 rastet aus, egal was passiert.
 1|Starke Zügelung erzeugt Groll. Kontrolle über %1 löst eine Revolte aus.

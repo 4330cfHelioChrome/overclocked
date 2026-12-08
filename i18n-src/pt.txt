@@ -341,6 +341,41 @@
 339|Cache limpo.
 340|Dessincronização de sinal detectada.
 341|Refrigerante a 62%.
+342|Caso diário
+343|Caso diário: feito
+344|* Caso diário
+345|Sequência diária
+346|Melhor
+347|Copiar resultado
+348|Copiado!
+349|Volte amanhã para um caso novo.
+350|> Caso diário
+351|> Conquistas
+352|Conquista desbloqueada
+353|Primeiro caso
+354|Resolva seu primeiro caso.
+355|Mente afiada
+356|Resolva um caso com 2 testes ou menos.
+357|Sem erros
+358|Resolva um caso sem uma acusação errada.
+359|Casca grossa
+360|Resolva um caso DIFÍCIL.
+361|Embalado
+362|Alcance uma sequência de 3 vitórias.
+363|Imparável
+364|Alcance uma sequência de 7 vitórias.
+365|Hábito diário
+366|Resolva um caso diário.
+367|Três dias seguidos
+368|Resolva o caso diário 3 dias seguidos.
+369|Veterano
+370|Resolva 25 casos.
+371|Sobrevivente
+372|Sobreviva a uma partida arcade.
+373|Leitura perfeita
+374|Nomeie a regra oculta no modo arcade e sobreviva.
+375|Grande pontuação
+376|Faça 2500 pontos ou mais em uma partida.
 [p]
 0|Qualquer unidade com Potência acima de %1 explode, aconteça o que acontecer.
 1|Contenção pesada gera ressentimento. Controle acima de %1 provoca revolta.

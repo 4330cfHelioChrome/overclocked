@@ -2,20 +2,49 @@
 import { CONFIG } from '../game/config.js';
 import { h } from '../util/dom.js';
 import { Case } from '../game/case.js';
-import { loadProfile, recordMatchOutcome, saveResult } from '../storage.js';
+import { awardAchievements, finishDaily, loadDaily, loadProfile, loadRecords, recordMatchOutcome, saveResult } from '../storage.js';
+import { ACHIEVEMENTS } from '../game/achievements.js';
+import { DAILY_CREDITS, shareText, yesterdayId } from '../game/daily.js';
+import { store } from '../util/safeStorage.js';
+import { showAchievements } from './toast.js';
 import { sfx } from '../audio.js';
 
 export function mountCaseResult(root, app) {
   const c = app.case;
   const res = c.result();
-  const { isBest } = saveResult({
-    difficulty: c.diff.id,
-    final: res.final,
-    survived: res.solved,
-    solved: res.solved,
-    rule: c.secret.rules[0].base,
-  });
-  const { profile, earned } = recordMatchOutcome({ final: res.final, survived: res.solved });
+  const daily = !!c.daily;
+  let isBest = false;
+  let profile = loadProfile();
+  let earned = 0;
+  let dailyState = null;
+  if (daily) {
+    // the daily case has no upgrades and does not touch the normal win streak
+    dailyState = finishDaily(c.daily, yesterdayId(), { solved: res.solved, used: res.used, final: res.final });
+    earned = res.solved ? DAILY_CREDITS : 0;
+    if (earned) {
+      profile.credits += earned;
+      store.set('overclocked.profile.v1', JSON.stringify(profile));
+    }
+  } else {
+    isBest = saveResult({ difficulty: c.diff.id, final: res.final, survived: res.solved, solved: res.solved, rule: c.secret.rules[0].base }).isBest;
+    ({ profile, earned } = recordMatchOutcome({ final: res.final, survived: res.solved }));
+  }
+  const fresh = awardAchievements(
+    {
+      mode: 'case',
+      solved: res.solved,
+      used: res.used,
+      wrong: c.wrong.length,
+      diff: c.diff.id,
+      streak: daily ? 0 : profile.streak,
+      daily,
+      dailyStreak: dailyState ? dailyState.streak : 0,
+      totalSolved: loadRecords().solved,
+      final: res.final,
+    },
+    ACHIEVEMENTS,
+  );
+  showAchievements(root, fresh);
   (res.solved ? sfx.win : sfx.lose)();
 
   const row = (label, value, cls = '') => h('tr', {}, h('td', {}, label), h('td', { class: `num ${cls}` }, value));
@@ -32,12 +61,28 @@ export function mountCaseResult(root, app) {
     : c.streak > 0
       ? `STREAK LOST (was ${c.streak})`
       : 'Solve a case to start a streak.';
+  const streakText = daily ? null : streakLine;
 
   const advice = res.solved
     ? res.used >= c.trialsMax
       ? 'Solved, but you used every test. Try builds that make units react DIFFERENTLY next time.'
       : 'Clean deduction. Try a harder difficulty.'
     : 'Tip: after each test, ask "which theory predicts exactly this?" Use different builds on each unit so one test rules out several theories.';
+
+  function shareButton() {
+    const b = h('button', { class: 'btn primary' }, 'COPY RESULT');
+    b.onclick = async () => {
+      sfx.click();
+      const text = shareText(c.daily, { solved: res.solved, used: res.used, final: res.final }, dailyState.streak);
+      try {
+        await navigator.clipboard.writeText(text);
+        b.textContent = 'COPIED!';
+      } catch {
+        b.textContent = text.split('\n')[0];
+      }
+    };
+    return b;
+  }
 
   root.append(
     h('h1', { class: `verdict ${res.solved ? 'ok' : 'bad'}` }, res.solved ? 'CASE SOLVED' : 'CASE FAILED'),
@@ -67,24 +112,29 @@ export function mountCaseResult(root, app) {
         ),
       ),
       isBest && res.final > 0 ? h('p', { class: 'ok blink' }, '** NEW PERSONAL BEST **') : null,
-      h('p', { class: res.solved ? 'ok' : 'warn' }, streakLine),
+      daily
+        ? h('p', { class: `statline ${res.solved ? 'ok' : 'warn'}` }, h('span', {}, 'DAILY STREAK'), `${dailyState.streak}`)
+        : h('p', { class: res.solved ? 'ok' : 'warn' }, streakText),
       h('p', { class: 'dim' }, `Credits earned: +${earned}  (total ${profile.credits})`),
     ),
     h(
       'div',
       { class: 'btn-row' },
-      h(
-        'button',
-        {
-          class: 'btn primary',
-          onclick: () => {
-            sfx.start();
-            app.case = new Case(app.diffId, { profile: loadProfile() });
-            app.go('case');
-          },
-        },
-        '> NEXT CASE',
-      ),
+      daily ? shareButton() : null,
+      daily
+        ? null
+        : h(
+            'button',
+            {
+              class: 'btn primary',
+              onclick: () => {
+                sfx.start();
+                app.case = new Case(app.diffId, { profile: loadProfile() });
+                app.go('case');
+              },
+            },
+            '> NEXT CASE',
+          ),
       h('button', { class: 'btn', onclick: () => app.go('shop') }, 'UPGRADE SHOP'),
       h('button', { class: 'btn', onclick: () => app.go('title') }, 'TITLE'),
     ),

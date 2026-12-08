@@ -1,5 +1,6 @@
 import { h } from '../util/dom.js';
-import { loadRecords, resetProfile, resetRecords } from '../storage.js';
+import { loadAchievements, loadRecords, resetDailyAndAchievements, resetProfile, resetRecords } from '../storage.js';
+import { ACHIEVEMENTS } from '../game/achievements.js';
 import { sfx } from '../audio.js';
 
 export function showRecords(root) {
@@ -21,6 +22,7 @@ export function showRecords(root) {
         )
       : [h('tr', {}, h('td', { colspan: 5, class: 'dim' }, 'No matches played yet.'))];
 
+    const have = loadAchievements();
     overlay.replaceChildren(
       h(
         'div',
@@ -40,6 +42,14 @@ export function showRecords(root) {
           h('thead', {}, h('tr', {}, ...['DATE', 'MODE', 'SCORE', 'RESULT', 'RULE'].map((t) => h('th', {}, t)))),
           h('tbody', {}, rows),
         ),
+        h('h3', {}, '> ACHIEVEMENTS'),
+        h(
+          'ul',
+          { class: 'ach-list' },
+          ...ACHIEVEMENTS.map((a) =>
+            h('li', { class: have[a.id] ? 'ok' : 'dim' }, h('strong', {}, have[a.id] ? '[x]' : '[ ]'), h('strong', {}, a.name), h('span', { class: 'ach-desc' }, a.desc)),
+          ),
+        ),
         h(
           'div',
           { class: 'btn-row' },
@@ -52,6 +62,7 @@ export function showRecords(root) {
                 if (btn.dataset.armed) {
                   resetRecords();
                   resetProfile();
+                  resetDailyAndAchievements();
                   render();
                 } else {
                   btn.dataset.armed = '1';
